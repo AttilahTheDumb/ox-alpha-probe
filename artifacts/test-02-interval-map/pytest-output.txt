@@ -1,0 +1,21 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.9.6, pytest-8.4.2, pluggy-1.6.0 -- /Users/user/intervalmap/.venv/bin/python
+cachedir: .pytest_cache
+hypothesis profile 'default'
+rootdir: /Users/user/intervalmap
+plugins: hypothesis-6.141.1
+collecting ... collected 11 items
+
+test_intervalmap.py::test_sequence_matches_oracle_and_stays_balanced PASSED [  9%]
+test_intervalmap.py::test_overlapping_add_always_raises PASSED           [ 18%]
+test_intervalmap.py::test_exact_duplicate_and_partial_overlaps_raise PASSED [ 27%]
+test_intervalmap.py::test_remove_nonexistent_always_raises PASSED        [ 36%]
+test_intervalmap.py::test_remove_from_empty_raises PASSED                [ 45%]
+test_intervalmap.py::test_remove_wrong_end_or_start_raises PASSED        [ 54%]
+test_intervalmap.py::test_empty_map_queries_none PASSED                  [ 63%]
+test_intervalmap.py::test_add_query_remove_roundtrip PASSED              [ 72%]
+test_intervalmap.py::test_invalid_bounds_rejected PASSED                 [ 81%]
+test_intervalmap.py::test_negative_and_adjacent_intervals PASSED         [ 90%]
+test_intervalmap.py::test_height_bound_on_dense_fill PASSED              [100%]
+
+============================== 11 passed in 0.84s ==============================

@@ -1,0 +1,381 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>24h Crypto Close Correlation — BTC · ETH · SOL</title>
+<style>
+  :root{
+    --bg:#0e1116; --card:#161b22; --border:#2a3038; --fg:#e6edf3; --muted:#8b949e;
+    --accent:#58a6ff; --err:#f85149; --warn:#d29922; --ok:#3fb950;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; padding:32px 20px; background:var(--bg); color:var(--fg);
+    font:15px/1.5 ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  }
+  .wrap{max-width:760px;margin:0 auto}
+  h1{font-size:19px;margin:0 0 2px;font-weight:650;letter-spacing:.2px}
+  .sub{color:var(--muted);font-size:13px;margin:0 0 18px}
+  .toolbar{display:flex;align-items:center;gap:14px;margin-bottom:14px;flex-wrap:wrap}
+  button{
+    font:inherit;color:var(--fg);background:#21262d;border:1px solid var(--border);
+    border-radius:8px;padding:7px 16px;cursor:pointer;transition:background .15s,border-color .15s;
+  }
+  button:hover:not(:disabled){background:#30363d;border-color:#484f58}
+  button:disabled{opacity:.55;cursor:wait}
+  button.active{background:#1f3a5f;border-color:var(--accent);color:#cde6ff}
+  :focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+  #status{color:var(--muted);font-size:13px;display:flex;align-items:center;gap:7px}
+  #status::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--ok);flex:none}
+  #status.bad::before{background:var(--err)}
+  #status.wait::before{background:var(--warn)}
+  #errorBox{
+    display:none;border-left:3px solid var(--err);background:rgba(248,81,73,.09);
+    border-radius:0 8px 8px 0;padding:12px 16px;margin-bottom:16px;font-size:13.5px;
+  }
+  #errorBox.show{display:block}
+  #errorBox strong{color:var(--err)}
+  #meta{color:var(--muted);font-size:12.5px;margin-bottom:14px;min-height:18px}
+  #meta strong{color:var(--fg);font-weight:600}
+  .staleBadge{color:var(--warn);font-weight:600}
+  .modes{display:inline-flex;gap:0;margin-bottom:16px}
+  .modes button:first-child{border-radius:8px 0 0 8px}
+  .modes button:last-child{border-radius:0 8px 8px 0;border-left:none}
+  #heatmap{
+    display:grid;grid-template-columns:minmax(52px,auto) repeat(3,minmax(130px,1fr));
+    gap:7px;background:var(--card);border:1px solid var(--border);border-radius:12px;padding:18px;
+  }
+  #heatmap .loading{grid-column:1/-1;color:var(--muted);text-align:center;padding:36px 0}
+  .hdr{align-self:end;text-align:center;color:var(--muted);font-size:13px;font-weight:600;padding-bottom:4px}
+  .hdr.row{align-self:center;text-align:right;padding-right:10px;padding-bottom:0}
+  .cell{
+    aspect-ratio:1.45;border-radius:9px;display:flex;flex-direction:column;justify-content:space-between;
+    padding:9px 11px;cursor:default;border:1px solid rgba(255,255,255,.06);
+    transition:transform .12s,box-shadow .12s;
+  }
+  .cell:hover,.cell:focus-visible{transform:scale(1.04);box-shadow:0 4px 18px rgba(0,0,0,.45);z-index:2}
+  .cell.diag{outline:1px dashed rgba(255,255,255,.18);outline-offset:-4px}
+  .cell .pair{font-size:10.5px;text-transform:uppercase;letter-spacing:.6px;opacity:.75}
+  .cell strong{font-size:17px;font-weight:700;text-align:right;font-variant-numeric:tabular-nums}
+  .legend{display:flex;align-items:center;gap:10px;margin-top:16px;font-size:12px;color:var(--muted)}
+  #legendBar{flex:1;height:10px;border-radius:5px;border:1px solid var(--border)}
+  .note{color:var(--muted);font-size:12px;margin-top:22px;line-height:1.55}
+  .note code{color:var(--fg);background:#21262d;border-radius:4px;padding:1px 5px;font-size:11.5px}
+  #tooltip{
+    position:fixed;z-index:10;pointer-events:none;max-width:280px;background:#090c10;
+    border:1px solid #484f58;border-radius:8px;padding:10px 13px;font-size:12.5px;line-height:1.5;
+    box-shadow:0 8px 28px rgba(0,0,0,.6);visibility:hidden;opacity:0;transition:opacity .1s;
+  }
+  #tooltip.on{visibility:visible;opacity:1}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>24-Hour Close Correlation &mdash; BTC &middot; ETH &middot; SOL</h1>
+    <p class="sub">Live Pearson correlation of hourly closes from Binance public market data. Vanilla JS, zero dependencies, runs from <code>file://</code>.</p>
+  </header>
+
+  <div class="toolbar">
+    <button id="refreshBtn" type="button">Refresh</button>
+    <span id="status" class="wait">Initialising&hellip;</span>
+  </div>
+
+  <div id="errorBox" role="alert"><strong>Data error.</strong> <span id="errorText"></span></div>
+
+  <main>
+    <div id="meta"></div>
+    <div class="modes" role="group" aria-label="Correlation input series">
+      <button id="modePrice" type="button" class="active">Price levels (per spec)</button>
+      <button id="modeLog" type="button">Hourly log returns</button>
+    </div>
+    <div id="heatmap" aria-label="Correlation heatmap"><div class="loading">Loading live data&hellip;</div></div>
+    <div class="legend"><span>&minus;1</span><div id="legendBar"></div><span>+1</span></div>
+    <p class="note">
+      Source: <code>GET /api/v3/klines</code>, Binance public REST (mirror <code>data-api.binance.vision</code>,
+      fallback <code>api.binance.com</code>) &mdash; no API key. Default matrix correlates the raw close-price
+      series as specified; the log-return view is provided because price-level correlation is dominated by
+      shared trend. The in-progress candle is excluded: exactly 24 completed hourly closes are used.
+      Failed or malformed responses raise a visible error &mdash; nothing is fabricated, and after a failed
+      refresh the previous verified matrix stays visible but is marked stale.
+    </p>
+  </main>
+</div>
+
+<div id="tooltip" aria-hidden="true"></div>
+
+<script>
+"use strict";
+(function () {
+  var SYMBOLS = ["BTCUSDT", "ETHUSDT", "SOLUSDT"];
+  var LABEL = { BTCUSDT: "BTC", ETHUSDT: "ETH", SOLUSDT: "SOL" };
+  var HOSTS = ["https://data-api.binance.vision", "https://api.binance.com"];
+  var INTERVAL_MS = 3600000;   // 1h
+  var NEED = 24;               // completed hourly closes required
+  var FETCH_TIMEOUT = 10000;   // ms per host attempt
+
+  function $(id) { return document.getElementById(id); }
+  var el = {
+    status: $("status"), errorBox: $("errorBox"), errorText: $("errorText"),
+    heat: $("heatmap"), meta: $("meta"), tip: $("tooltip"),
+    refresh: $("refreshBtn"), modePrice: $("modePrice"), modeLog: $("modeLog")
+  };
+  $("legendBar").style.background =
+    "linear-gradient(90deg, rgb(33,102,172), rgb(238,238,238), rgb(178,24,43))";
+
+  // ---- application state (exposed for transparency/debugging) ----
+  var state = {
+    loaded: false, stale: false, mode: "price",
+    closes: {},                 // sym -> [{t: openTimeMs, c: close}]
+    matrixPrice: null,          // 3x3 Pearson over close prices
+    matrixLog: null,            // 3x3 Pearson over hourly log returns
+    window: null,               // {fromMs, toMs} first open -> last close
+    source: null, updatedAt: null
+  };
+  window.__STATE = state;
+
+  function fmtUtc(ms) {
+    return new Date(ms).toISOString().replace("T", " ").slice(0, 16) + " UTC";
+  }
+
+  // ---------- networking ----------
+  function fetchWithTimeout(url) {
+    var ac = new AbortController();
+    var timer = setTimeout(function () { ac.abort(); }, FETCH_TIMEOUT);
+    return fetch(url, { cache: "no-store", signal: ac.signal })
+      .finally(function () { clearTimeout(timer); });
+  }
+
+  function validateKlines(raw) {
+    if (!Array.isArray(raw)) throw new Error("unexpected payload shape (expected an array)");
+    if (raw.length < NEED + 1)
+      throw new Error("only " + raw.length + " candles returned, " + (NEED + 1) + " required");
+    var completed = raw.slice(0, -1);          // drop the in-progress candle
+    var slice = completed.slice(-NEED);        // exactly the last 24 completed hours
+    var out = [];
+    for (var i = 0; i < slice.length; i++) {
+      var row = slice[i];
+      if (!Array.isArray(row) || row.length < 5) throw new Error("row " + i + " malformed");
+      var t = Number(row[0]), c = Number(row[4]);
+      if (!Number.isFinite(t)) throw new Error("row " + i + ": bad timestamp");
+      if (!Number.isFinite(c) || c <= 0) throw new Error('row ' + i + ': bad close "' + row[4] + '"');
+      if (i > 0 && t - out[i - 1].t !== INTERVAL_MS)
+        throw new Error("non-hourly candle spacing detected (" + ((t - out[i - 1].t) / 60000) + " min)");
+      out.push({ t: t, c: c });
+    }
+    return out;
+  }
+
+  function fetchSeries(sym) {
+    var attempts = [];
+    var chain = Promise.reject();
+    HOSTS.forEach(function (host) {
+      chain = chain.catch(function () {
+        var url = host + "/api/v3/klines?symbol=" + sym + "&interval=1h&limit=" + (NEED + 1);
+        return fetchWithTimeout(url).then(function (res) {
+          if (!res.ok) throw new Error("HTTP " + res.status);
+          return res.text().then(function (text) {
+            var json;
+            try { json = JSON.parse(text); }
+            catch (e) { throw new Error("response was not valid JSON"); }
+            return { series: validateKlines(json), host: host };
+          });
+        }).catch(function (err) {
+          var reason = err.name === "AbortError"
+            ? "timeout after " + (FETCH_TIMEOUT / 1000) + "s" : (err.message || String(err));
+          attempts.push(host.replace(/^https:\/\//, "") + ": " + reason);
+          throw err;
+        });
+      });
+    });
+    return chain.catch(function () {
+      throw new Error(LABEL[sym] + " \u2014 all sources failed (" + attempts.join("; ") + ")");
+    });
+  }
+
+  // ---------- statistics ----------
+  function pearson(a, b) {
+    var n = a.length, ma = 0, mb = 0, i;
+    for (i = 0; i < n; i++) { ma += a[i]; mb += b[i]; }
+    ma /= n; mb /= n;
+    var cov = 0, va = 0, vb = 0;
+    for (i = 0; i < n; i++) {
+      var da = a[i] - ma, db = b[i] - mb;
+      cov += da * db; va += da * da; vb += db * db;
+    }
+    if (va === 0 || vb === 0) return NaN;      // zero variance -> undefined correlation
+    return cov / Math.sqrt(va * vb);
+  }
+
+  function logReturns(series) {
+    var r = [];
+    for (var i = 1; i < series.length; i++) r.push(Math.log(series[i].c / series[i - 1].c));
+    return r;
+  }
+
+  function matrixFor(vecs) {
+    var m = [], i, j;
+    for (i = 0; i < vecs.length; i++) {
+      m.push([]);
+      for (j = 0; j < vecs.length; j++)
+        m[i][j] = (i === j) ? 1 : pearson(vecs[i], vecs[j]);
+    }
+    return m;
+  }
+
+  // ---------- presentation ----------
+  var C_ZERO = [238, 238, 238], C_NEG = [33, 102, 172], C_POS = [178, 24, 43];
+  function colorFor(r) {
+    if (!Number.isFinite(r)) return "#3d444d";
+    var t = Math.max(-1, Math.min(1, r));
+    var end = t < 0 ? C_NEG : C_POS, mag = Math.abs(t), c = [];
+    for (var i = 0; i < 3; i++)
+      c.push(Math.round(C_ZERO[i] + (end[i] - C_ZERO[i]) * mag));
+    return "rgb(" + c[0] + "," + c[1] + "," + c[2] + ")";
+  }
+
+  function fmtR(r) {
+    return Number.isFinite(r) ? (r >= 0 ? "+" : "") + r.toFixed(3) : "n/a";
+  }
+
+  function render() {
+    var m = state.mode === "price" ? state.matrixPrice : state.matrixLog;
+    var html = ['<div class="corner"></div>'], i, j;
+    for (j = 0; j < 3; j++) html.push('<div class="hdr">' + LABEL[SYMBOLS[j]] + "</div>");
+    for (i = 0; i < 3; i++) {
+      html.push('<div class="hdr row">' + LABEL[SYMBOLS[i]] + "</div>");
+      for (j = 0; j < 3; j++) {
+        var r = m[i][j], diag = (i === j);
+        var fg = (!Number.isFinite(r) || Math.abs(r) > 0.55) ? "#fff" : "#1c2128";
+        html.push(
+          '<div class="cell' + (diag ? " diag" : "") + '" tabindex="0" role="img"' +
+          ' data-i="' + i + '" data-j="' + j + '"' +
+          ' aria-label="' + LABEL[SYMBOLS[i]] + ' vs ' + LABEL[SYMBOLS[j]] + ": " + fmtR(r) + '"' +
+          ' style="background:' + colorFor(r) + ";color:" + fg + '">' +
+          "<span class=\"pair\">" + (diag ? LABEL[SYMBOLS[i]] : LABEL[SYMBOLS[i]] + "\u00b7" + LABEL[SYMBOLS[j]]) + "</span>" +
+          "<strong>" + fmtR(r) + "</strong></div>"
+        );
+      }
+    }
+    el.heat.innerHTML = html.join("");
+    el.meta.innerHTML =
+      "Window: <strong>" + fmtUtc(state.window.fromMs) + " \u2192 " + fmtUtc(state.window.toMs) + "</strong>" +
+      " \u00b7 " + (state.mode === "price" ? "24 price levels" : "23 log returns") +
+      " \u00b7 source: <code>" + state.source + "</code>" +
+      (state.stale ? ' \u00b7 <span class="staleBadge">STALE \u2014 last good data ' +
+        fmtUtc(state.updatedAt) + "</span>" : "");
+  }
+
+  // ---------- tooltip ----------
+  function tipHtml(i, j) {
+    var m = state.mode === "price" ? state.matrixPrice : state.matrixLog;
+    var n = state.mode === "price" ? NEED : NEED - 1;
+    var kind = state.mode === "price" ? "hourly closes (price levels)" : "hourly log returns";
+    return "<strong>" + LABEL[SYMBOLS[i]] + " \u2194 " + LABEL[SYMBOLS[j]] + "</strong><br>" +
+      "Pearson r = " + fmtR(m[i][j]) + "<br>n = " + n + " " + kind + "<br>" +
+      fmtUtc(state.window.fromMs) + " \u2192 " + fmtUtc(state.window.toMs) + "<br><em>" + state.source + "</em>";
+  }
+  function moveTip(x, y) {
+    var pad = 14, r = el.tip.getBoundingClientRect(), tx = x + pad, ty = y + pad;
+    if (tx + r.width > window.innerWidth - 8) tx = x - r.width - pad;
+    if (ty + r.height > window.innerHeight - 8) ty = y - r.height - pad;
+    el.tip.style.left = tx + "px"; el.tip.style.top = ty + "px";
+  }
+  function showTip(cell, x, y) {
+    el.tip.innerHTML = tipHtml(Number(cell.dataset.i), Number(cell.dataset.j));
+    el.tip.classList.add("on");
+    moveTip(x, y);
+  }
+  function hideTip() { el.tip.classList.remove("on"); }
+
+  el.heat.addEventListener("mouseover", function (e) {
+    var c = e.target.closest(".cell");
+    if (c) showTip(c, e.clientX, e.clientY);
+  });
+  el.heat.addEventListener("mousemove", function (e) {
+    if (el.tip.classList.contains("on")) moveTip(e.clientX, e.clientY);
+  });
+  el.heat.addEventListener("mouseleave", hideTip);
+  el.heat.addEventListener("focusin", function (e) {
+    var c = e.target.closest(".cell");
+    if (c) { var b = c.getBoundingClientRect(); showTip(c, b.left + b.width / 2, b.bottom); }
+  });
+  el.heat.addEventListener("focusout", hideTip);
+
+  // ---------- error handling ----------
+  function showError(msg) {
+    el.errorText.textContent = msg + " No values are shown from failed sources." +
+      (state.loaded
+        ? " The matrix below is the last successfully verified dataset, marked STALE."
+        : " Nothing has been loaded yet.");
+    el.errorBox.classList.add("show");
+  }
+
+  // ---------- load / refresh ----------
+  function load() {
+    el.refresh.disabled = true;
+    el.refresh.textContent = "Refreshing\u2026";
+    setStatus("Fetching live data\u2026", "wait");
+    el.errorBox.classList.remove("show");
+
+    Promise.allSettled(SYMBOLS.map(fetchSeries)).then(function (settled) {
+      var fails = [], results = [], k;
+      for (k = 0; k < settled.length; k++) {
+        if (settled[k].status === "rejected") fails.push(settled[k].reason.message);
+        else results.push(settled[k].value);
+      }
+      if (fails.length) throw new Error(fails.join(" \u00b7 "));
+
+      state.closes = {};
+      for (k = 0; k < SYMBOLS.length; k++) state.closes[SYMBOLS[k]] = results[k].series;
+      state.source = results.map(function (r) { return r.host.replace(/^https:\/\//, ""); })
+                            .filter(function (h, idx, arr) { return arr.indexOf(h) === idx; })
+                            .join(", ");
+      var s0 = results[0].series;
+      state.window = { fromMs: s0[0].t, toMs: s0[s0.length - 1].t + INTERVAL_MS };
+
+      state.matrixPrice = matrixFor(SYMBOLS.map(function (s) {
+        return state.closes[s].map(function (p) { return p.c; });
+      }));
+      state.matrixLog = matrixFor(SYMBOLS.map(function (s) { return logReturns(state.closes[s]); }));
+
+      state.loaded = true; state.stale = false; state.updatedAt = Date.now();
+      render();
+      setStatus("Live \u00b7 updated " + new Date().toUTCString().slice(17, 25) + " UTC", "");
+    }).catch(function (err) {
+      var msg = (err && err.message) ? err.message : String(err);
+      if (state.loaded) {
+        state.stale = true;
+        render();
+        setStatus("Update failed \u2014 showing stale data", "bad");
+      } else {
+        setStatus("Offline / unreachable", "bad");
+      }
+      showError(msg);
+    }).finally(function () {
+      el.refresh.disabled = false;
+      el.refresh.textContent = "Refresh";
+    });
+  }
+
+  function setStatus(text, cls) {
+    el.status.textContent = text;
+    el.status.className = cls || "";
+  }
+
+  el.refresh.addEventListener("click", load);
+  el.modePrice.addEventListener("click", function () { setMode("price"); });
+  el.modeLog.addEventListener("click", function () { setMode("log"); });
+  function setMode(m) {
+    state.mode = m;
+    el.modePrice.classList.toggle("active", m === "price");
+    el.modeLog.classList.toggle("active", m !== "price");
+    if (state.loaded) render();
+  }
+
+  load();
+})();
+</script>
+</body>
+</html>

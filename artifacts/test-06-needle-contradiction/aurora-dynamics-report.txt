@@ -1,0 +1,839 @@
+AURORA DYNAMICS CORPORATION
+Annual Report 2026
+Fiscal Year Ended March 31, 2026
+
+---
+
+LETTER FROM THE CHIEF EXECUTIVE OFFICER
+
+To Our Shareholders, Employees, and Partners:
+
+It is my privilege to present the Aurora Dynamics Corporation Annual Report for fiscal year 2026, a period that has tested our resilience, rewarded our strategic patience, and positioned us for what I believe will be the most transformative chapter in our company's thirty-four-year history. When I assumed the role of Chief Executive Officer in 2019, I spoke about the need to build an organization that could navigate cyclical headwinds while maintaining the operational discipline necessary to capitalize on structural tailwinds. Six years later, I am gratified to report that we have made substantial progress on both fronts, even as the global macroeconomic environment has proven more volatile than any of us anticipated.
+
+Fiscal 2026 was a year of consolidation and selective expansion. Revenue reached $4.87 billion, representing a 7.3 percent increase over the prior year and marking our fourth consecutive year of top-line growth. More importantly, we expanded our adjusted operating margin by 110 basis points to 14.2 percent, driven primarily by productivity improvements in our European manufacturing network and the successful integration of the Meridian Components acquisition, which closed in the second quarter. Our free cash flow generation of $612 million provided us with the financial flexibility to accelerate capital expenditures in our highest-return projects while simultaneously returning $298 million to shareholders through dividends and share repurchases.
+
+The industrial automation sector in which we operate continues to undergo profound transformation. The convergence of artificial intelligence, advanced materials science, and energy-efficient electromechanical systems has created demand profiles that did not exist even three years ago. Our customers — ranging from tier-one automotive suppliers to precision agriculture equipment manufacturers — are asking us to solve problems that straddle the boundary between hardware and software. In response, we have reorganized our research and development function around three horizontal capability platforms: adaptive motion control, predictive maintenance analytics, and sustainable powertrain integration. Each platform draws talent from our legacy product divisions while maintaining a centralized roadmap governance structure that prevents the duplication of effort that has historically plagued engineering organizations of our scale.
+
+Our commitment to operational excellence has never been more visible than in the performance of our flagship facility in Stuttgart, which achieved ISO 50001 energy management certification in January and reduced its per-unit energy consumption by 23 percent year-over-year. This was not the result of a single initiative but rather the cumulative effect of hundreds of micro-improvements identified by our shop-floor teams through the Kaizen program we launched in 2023. I have visited the Stuttgart plant on four occasions this year, and on each visit I have been struck by the degree of ownership that our operators feel toward the equipment, processes, and outcomes they control. This cultural transformation — from compliance-driven execution to autonomous problem-solving — is the single most durable competitive advantage we are building.
+
+Looking ahead, we face a complex geopolitical landscape that demands both caution and conviction. Trade policy uncertainty between major economic blocs has complicated our supply chain planning, particularly for rare-earth magnet assemblies and certain categories of semiconductor components. We have responded by diversifying our supplier base, increasing safety stock for critical items, and investing in alternative material formulations that reduce dependence on geographically concentrated inputs. These measures carry a near-term cost, but they are essential to maintaining the delivery reliability upon which our customer relationships depend.
+
+I would be remiss if I did not acknowledge the extraordinary dedication of our global workforce. At the close of fiscal 2026, Aurora Dynamics employed 18,400 people across twenty-three countries. Our voluntary turnover rate declined to 8.1 percent, the lowest in a decade, and our employee engagement score reached 74 percent in the annual pulse survey. These metrics matter not because they appear in investor presentations but because they reflect the lived experience of the individuals who design our products, operate our equipment, and serve our customers every day. We have invested meaningfully in technical training, leadership development, and mental health resources because we understand that sustainable performance requires sustainable people.
+
+In the pages that follow, you will find a detailed account of our financial results, strategic initiatives, and risk factors. I encourage you to read them not as disconnected data points but as chapters in a coherent narrative about a company that is learning to balance the imperatives of growth, profitability, and responsibility in an era of unprecedented change. We do not pretend to have all the answers, but we are committed to asking the right questions and to holding ourselves accountable for the outcomes we produce.
+
+Thank you for your continued trust in Aurora Dynamics.
+
+Sincerely,
+
+Margaret Chen
+Chief Executive Officer
+Aurora Dynamics Corporation
+June 15, 2026
+
+---
+
+BUSINESS OVERVIEW AND STRATEGIC FRAMEWORK
+
+Aurora Dynamics Corporation is a leading designer and manufacturer of precision electromechanical systems, industrial automation components, and integrated powertrain solutions for transportation, agriculture, and material handling applications. Founded in 1992 and headquartered in Cleveland, Ohio, the company operates through three reportable segments: Motion Systems, Power Solutions, and Industrial Controls. Our products are sold to original equipment manufacturers, system integrators, and aftermarket distributors in more than sixty countries, with revenue diversification that has reduced our historical dependence on any single end market or geographic region.
+
+The Motion Systems segment, which accounted for 42 percent of fiscal 2026 revenue, designs and manufactures servo motors, linear actuators, rotary position sensors, and custom gearbox assemblies. These products are essential components in robotic arms, CNC machine tools, automated guided vehicles, and medical imaging equipment. The segment's competitive position rests on three pillars: proprietary magnetic circuit designs that deliver higher torque density than commercially available alternatives, a modular architecture that allows customers to configure standardized subcomponents into application-specific solutions, and a global service network that provides technical support, spare parts, and field retrofit services within forty-eight hours of request.
+
+The Power Solutions segment contributed 35 percent of revenue in fiscal 2026 and has emerged as our fastest-growing division. This segment produces high-efficiency electric motors, motor controllers, and battery management systems for electric forklifts, agricultural machinery, and light commercial vehicles. The transition from internal combustion to electric propulsion in these applications is not merely a regulatory compliance story; it is a total-cost-of-ownership story. Our customers are discovering that electric powertrains reduce maintenance costs, improve operator ergonomics through reduced vibration and noise, and enable precision control algorithms that were impossible with hydraulic or mechanical transmission systems. We have invested aggressively in this segment, increasing R&D spending by 28 percent over the past two years and expanding our testing facilities in Michigan and the Netherlands.
+
+The Industrial Controls segment, representing 23 percent of revenue, provides programmable logic controllers, human-machine interface panels, and edge computing modules that serve as the nervous system of modern manufacturing lines. This segment has historically been more cyclical than the others, tied as it is to capital expenditure cycles in the automotive and consumer electronics industries. However, we have deliberately shifted the product mix toward recurring-revenue models, including software subscriptions for predictive maintenance dashboards and remote diagnostics services. By the end of fiscal 2026, recurring revenue accounted for 31 percent of Industrial Controls segment revenue, up from 19 percent three years earlier.
+
+Our strategic framework for the next five years is built around four interconnected priorities. First, we intend to deepen our presence in the Asia-Pacific region, which we believe will account for 40 percent of global demand growth in our addressable markets through 2030. Second, we will continue to invest in digitalization, both in our own manufacturing operations and in the smart-product features we offer customers. Third, we are committed to reducing the carbon intensity of our products and operations in line with the Science Based Targets initiative, with interim milestones for 2028 and 2032. Fourth, we will pursue disciplined M&A to fill capability gaps and expand our geographic footprint, with a particular focus on mid-sized European and Asian targets that offer complementary technologies.
+
+The competitive landscape in our industry is intensifying. Chinese manufacturers have improved their quality and reliability to the point where they are now credible competitors in several of our product categories, particularly in standard-efficiency motors and basic motion controllers. We do not intend to compete with these suppliers on price alone; instead, we are differentiating through application engineering, customization speed, and lifecycle service. Our average customer relationship spans eleven years, and our aftermarket parts business generates gross margins that are approximately 800 basis points higher than our original equipment business. These dynamics create powerful incentives for customers to stay within the Aurora ecosystem once they have made their initial platform selection.
+
+Technology development remains the engine of our long-term value creation. In fiscal 2026, we filed 187 new patent applications, bringing our active patent portfolio to 2,340 granted patents and pending applications. Our research priorities include permanent-magnet-free motor topologies, solid-state power electronics, and machine-learning-based control algorithms that adapt in real time to load variations and environmental conditions. We maintain collaborative research relationships with fourteen universities and participate in three industry consortia focused on next-generation manufacturing technologies. These partnerships provide early visibility into emerging technical approaches and allow us to influence standards development in directions that favor our architectural choices.
+
+---
+
+FINANCIAL REVIEW
+
+Consolidated revenue for fiscal 2026 was $4,872 million, an increase of 7.3 percent from $4,540 million in fiscal 2025. On a constant-currency basis, revenue growth was 9.1 percent, with foreign exchange translation reducing reported growth by 1.8 percentage points, primarily due to the strengthening of the U.S. dollar against the euro and Japanese yen. Gross profit was $1,609 million, yielding a gross margin of 33.0 percent, up from 31.8 percent in the prior year. The margin expansion was attributable to favorable product mix shifts toward higher-margin Power Solutions offerings, productivity gains in our European manufacturing network, and the absence of the supply chain disruption costs that had depressed margins in fiscal 2025.
+
+Selling, general, and administrative expenses were $712 million, or 14.6 percent of revenue, compared to $691 million and 15.2 percent in fiscal 2025. The absolute dollar increase reflected higher variable compensation accruals tied to strong financial performance, increased investment in digital marketing and e-commerce capabilities, and the full-year effect of the Meridian Components acquisition. Research and development expenses totaled $438 million, representing 9.0 percent of revenue, up from $398 million and 8.8 percent in the prior year. We view this level of R&D intensity as essential to maintaining our technology leadership and have committed to keeping R&D spending at or above 8.5 percent of revenue through the current strategic planning cycle.
+
+Operating income was $459 million, yielding an operating margin of 9.4 percent, compared to $382 million and 8.4 percent in fiscal 2025. Adjusted operating income, which excludes acquisition-related amortization, restructuring charges, and certain legal settlements, was $692 million, for an adjusted operating margin of 14.2 percent. The reconciliation between GAAP and adjusted operating income is provided in the Non-GAAP Financial Measures section of this report. Net income attributable to Aurora Dynamics Corporation was $312 million, or $4.18 per diluted share, compared to $258 million and $3.44 per diluted share in fiscal 2025.
+
+Cash flow from operations was $734 million, up from $651 million in the prior year. The improvement was driven by higher net income, favorable working capital dynamics, and reduced cash consumption from inventory buildup. Capital expenditures were $122 million, focused primarily on capacity expansion in our Michigan and Netherlands facilities, tooling for new product launches, and IT infrastructure modernization. Free cash flow, defined as cash flow from operations less capital expenditures, was $612 million, representing a free cash flow conversion rate of 196 percent relative to net income. This strong conversion reflects the capital-light nature of our incremental growth, as much of our revenue increase has come from products that leverage existing manufacturing platforms.
+
+Our balance sheet remains conservative and provides substantial financial flexibility. At March 31, 2026, we had cash and cash equivalents of $1,084 million and total debt of $1,450 million, yielding a net debt position of $366 million. Our net debt-to-EBITDA ratio was 0.4x, well below our internal ceiling of 2.5x and the covenants in our revolving credit facility. In February 2026, we issued $400 million of senior unsecured notes with a coupon of 4.875 percent, using the proceeds to refinance higher-coupon debt maturing in 2027 and to pre-fund a portion of our fiscal 2027 capital expenditure program. The weighted average maturity of our debt portfolio is now 6.2 years, and our weighted average cost of debt is 4.1 percent.
+
+During fiscal 2026, we returned $298 million to shareholders, consisting of $148 million in dividends and $150 million in share repurchases. The board of directors approved a 9 percent increase in the quarterly dividend, to $0.52 per share, reflecting confidence in the sustainability of our cash generation. We have $340 million remaining under our current share repurchase authorization and expect to continue repurchasing shares opportunistically based on valuation and capital allocation priorities.
+
+---
+
+SEGMENT ANALYSIS
+
+Motion Systems
+
+The Motion Systems segment generated revenue of $2,046 million in fiscal 2026, an increase of 5.8 percent from $1,934 million in the prior year. Segment operating income was $327 million, yielding an operating margin of 16.0 percent, up from 15.2 percent in fiscal 2025. The margin improvement was driven by volume leverage, favorable mix toward higher-precision servo products, and the completion of the Stuttgart productivity program.
+
+Order intake in the segment was robust, with a book-to-bill ratio of 1.08 for the full year. Demand was particularly strong in the semiconductor capital equipment and warehouse automation end markets, where customers are investing in capacity to support the ongoing build-out of AI data center infrastructure and e-commerce fulfillment networks. Our linear actuator product line, which targets precision positioning applications in lithography and inspection equipment, grew revenue by 22 percent year-over-year and now represents 18 percent of segment revenue.
+
+We continued to invest in the expansion of our Asian manufacturing footprint during the year. The new Jakarta factory will commence operations in Q3 2027, adding 12,000 units per month to our Southeast Asian production footprint, representing a critical milestone in our regional diversification strategy. This facility will produce standard-efficiency servo motors and rotary position sensors for the ASEAN market, allowing us to reduce lead times for local customers from twelve weeks to four weeks while avoiding the tariff exposure associated with shipping finished goods from our European plants. The Jakarta site will also serve as a regional distribution hub, consolidating inventory for our Australian, Indonesian, Thai, and Vietnamese customers.
+
+The segment's aftermarket business grew by 8.4 percent, driven by increased adoption of our predictive maintenance subscription service, which uses vibration and temperature data from installed motors to forecast bearing failures and recommend proactive replacements. We now have 14,200 connected assets enrolled in the service, up from 9,800 at the beginning of the fiscal year. The recurring revenue from these subscriptions provides a more stable earnings base and strengthens customer retention by embedding our technical expertise directly into their maintenance workflows.
+
+Looking forward, we expect the Motion Systems segment to grow revenue at a mid-single-digit rate in fiscal 2027, with margin expansion of 50 to 100 basis points. The primary growth drivers will be continued strength in semiconductor equipment, the ramp-up of our next-generation servo platform, and the contribution from the Jakarta facility once it reaches steady-state production. We are monitoring the automotive capital expenditure cycle closely, as several of our major customers have indicated plans to delay certain electrification-related tooling investments in response to slower-than-expected EV adoption in the mass-market segment.
+
+Power Solutions
+
+The Power Solutions segment reported revenue of $1,705 million, an increase of 11.2 percent from $1,533 million in fiscal 2025. Segment operating income was $222 million, for an operating margin of 13.0 percent, compared to $189 million and 12.3 percent in the prior year. The margin expansion was attributable to volume leverage, improved pricing discipline, and the completion of yield-improvement initiatives at our battery management system assembly line in Michigan.
+
+The electric forklift market, which represents approximately 35 percent of segment revenue, continued its structural shift from lead-acid to lithium-ion battery systems. Our integrated powertrain offering, which combines a high-efficiency permanent-magnet motor with a matched motor controller and battery management system, has gained traction with the top three global forklift OEMs. We secured three new platform wins during the year, with combined lifetime revenue potential estimated at $340 million. These wins reflect the technical maturity of our third-generation motor topology, which achieves a peak efficiency of 96.2 percent while eliminating the need for rare-earth magnets through an innovative ferrite-assisted reluctance design.
+
+In the agricultural machinery market, we experienced strong demand for our electric drivetrain kits that convert conventional diesel-powered tractors to hybrid or fully electric operation. European regulatory pressure, combined with total-cost-of-ownership advantages for high-utilization farming operations, has accelerated adoption. Revenue from agricultural applications grew by 19 percent year-over-year, and we have expanded our dealer network in France, Germany, and Poland to support this growth. We are also piloting a battery-swapping service model for agricultural customers, which eliminates the downtime associated with plug-in charging during critical planting and harvest windows.
+
+The segment's R&D spending increased by 31 percent, reflecting accelerated development of our solid-state motor controller platform and next-generation thermal management systems. We opened a new technology center in Eindhoven, Netherlands, in November 2025, which focuses on wide-bandgap semiconductor applications and multi-physics simulation. The Eindhoven team has already delivered two breakthrough innovations: a gallium-nitride-based inverter that reduces switching losses by 40 percent compared to silicon IGBT equivalents, and a compact liquid-cooling architecture that allows us to increase continuous power output by 25 percent without enlarging the motor envelope.
+
+We expect the Power Solutions segment to remain our fastest-growing division in fiscal 2027, with revenue growth in the low-double-digit range. Margin performance will depend on our ability to pass through commodity cost increases, particularly for copper and lithium carbonate, and on the operational ramp-up of the Eindhoven facility. We have entered into forward purchase agreements for approximately 60 percent of our copper requirements for the coming year, which should provide partial insulation from spot price volatility.
+
+Industrial Controls
+
+The Industrial Controls segment generated revenue of $1,121 million, an increase of 4.1 percent from $1,077 million in fiscal 2025. Segment operating income was $143 million, yielding an operating margin of 12.8 percent, compared to $138 million and 12.8 percent in the prior year. The flat margin reflects the investments we are making in the transition from hardware-centric to software-centric business models, which carry lower gross margins in the near term but higher lifetime value and lower capital intensity.
+
+Our programmable logic controller product line experienced modest growth of 2.3 percent, as customers in the automotive and consumer electronics sectors deferred certain capacity expansion projects. However, our edge computing and predictive analytics software offerings grew by 34 percent and now represent 19 percent of segment revenue. The Aurora Insight platform, which aggregates sensor data from production equipment to detect anomalies and recommend maintenance actions, has been adopted by 340 manufacturing facilities worldwide. Average revenue per customer for the platform is $47,000 annually, and gross retention rates exceed 94 percent.
+
+We completed the integration of the Meridian Components acquisition during the second quarter, consolidating their PLC programming environment into our unified software development kit. The integration was completed ahead of schedule and under budget, and we have already realized $18 million in annualized cost synergies from consolidating overlapping R&D projects and back-office functions. The Meridian customer base has responded positively to the expanded product portfolio, with cross-sell revenue of $24 million in the second half of the fiscal year.
+
+The segment's outlook for fiscal 2027 is cautiously optimistic. We expect revenue growth in the mid-single-digit range, with accelerating contributions from software subscriptions as customers renew and expand their Aurora Insight deployments. We are particularly excited about the launch of Aurora Insight 3.0, which incorporates generative AI capabilities to generate natural-language maintenance recommendations and automate the creation of standard operating procedures based on detected fault patterns.
+
+---
+
+REGIONAL OPERATIONS
+
+North America
+
+Our North American operations, which include manufacturing facilities in Michigan, Ohio, and Mexico, as well as our corporate headquarters in Cleveland, generated revenue of $2,184 million in fiscal 2026, representing 44.8 percent of consolidated revenue. The region's revenue growth of 6.2 percent was driven by strong demand in the electric forklift and agricultural machinery end markets, partially offset by weakness in automotive capital equipment.
+
+The Michigan facility, which serves as our primary Power Solutions manufacturing site, completed a $34 million expansion project in January 2026, increasing its annual motor assembly capacity by 18 percent. The expansion included the installation of three new automated winding lines, a upgraded varnish impregnation system, and a expanded battery pack assembly area. The project was completed on schedule and has already achieved its target throughput rates. We are now evaluating a second phase of expansion that would add solid-state controller assembly capability, contingent on successful qualification of our gallium-nitride designs.
+
+Our Mexican facility in Querétaro continues to serve as a cost-competitive manufacturing location for standard-efficiency motors and basic motion controllers destined for the North American aftermarket. The facility achieved OSHA VPP Star certification in March, recognizing its excellence in workplace safety. Labor turnover at the site has declined to 4.2 percent annually, reflecting competitive wages, comprehensive benefits, and active employee engagement programs. We have no current plans to expand the Querétaro facility, but we maintain optionality to add capacity if demand for our standard-efficiency product lines exceeds current forecasts.
+
+Europe
+
+European operations contributed $1,560 million in revenue, or 32.0 percent of the total, with growth of 8.7 percent on a reported basis and 11.2 percent in constant currency. The outperformance relative to North America was driven by robust demand for agricultural electrification products in France and Germany, as well as strong aftermarket parts sales across the region.
+
+The Stuttgart facility remains the crown jewel of our European manufacturing network. In addition to its energy efficiency achievements, the plant completed a comprehensive digital transformation in fiscal 2026, deploying a Manufacturing Execution System that provides real-time visibility into work-in-process inventory, equipment utilization, and quality metrics. The system has reduced average order-to-ship lead times by 31 percent and improved first-pass yield by 2.4 percentage points. We are now replicating the Stuttgart digital architecture at our smaller facilities in Poland and the Czech Republic, with full deployment expected by the end of calendar 2027.
+
+Our Eindhoven technology center, which opened in November 2025, has quickly become a hub for power electronics innovation. The facility houses a state-of-the-art cleanroom for semiconductor packaging, a climatic test chamber capable of simulating operating conditions from minus forty to plus eighty-five degrees Celsius, and a team of forty-seven engineers recruited from leading Dutch technical universities. We have committed to investing an additional €22 million in the Eindhoven facility over the next three years to expand its prototyping and pilot production capabilities.
+
+Regulatory developments in Europe continue to shape our product development priorities. The EU's Ecodesign for Sustainable Products Regulation, which enters into force in 2027, will impose new requirements on product durability, repairability, and recyclability. We have established a cross-functional task force to ensure compliance and to identify competitive opportunities arising from the regulation. Our preliminary assessment suggests that our modular product architectures and established remanufacturing capabilities position us favorably relative to competitors who have optimized for lowest first cost rather than total lifecycle value.
+
+Asia-Pacific
+
+Asia-Pacific revenue was $928 million, representing 19.0 percent of consolidated revenue and growth of 8.1 percent. The region's growth was led by strong demand in Japan, South Korea, and Australia, with more modest contributions from Southeast Asian markets.
+
+Our Japanese subsidiary, Aurora Dynamics K.K., celebrated its twentieth anniversary during the fiscal year. The organization has evolved from a pure sales and service operation to a fully integrated business unit with local product customization, aftermarket support, and supply chain management capabilities. Japanese customers place a premium on quality consistency and delivery precision, and our K.K. team has developed operational practices that we are now exporting to other regions. The subsidiary's revenue grew by 12 percent and its operating margin exceeded the corporate average for the first time.
+
+In China, we continue to navigate a complex competitive and regulatory environment. Domestic competitors have gained share in standard-efficiency product categories through aggressive pricing, while foreign manufacturers face increasing scrutiny under the country's data localization and cybersecurity requirements. We have responded by focusing our Chinese efforts on premium applications where our technology differentiation is most pronounced, including semiconductor equipment and medical devices. Revenue from these premium segments grew by 15 percent, while our overall China revenue declined by 3 percent as we deliberately exited certain low-margin product lines.
+
+Southeast Asia represents our highest-priority growth market for the next five years. The ASEAN region's manufacturing base is expanding rapidly as multinationals diversify their supply chains away from China, and local governments are investing heavily in infrastructure and industrial parks. We have established direct sales and service operations in Thailand, Vietnam, and Indonesia, and we are building a regional manufacturing presence that will allow us to compete effectively for local content requirements. The Jakarta facility, which I discussed in the Segment Analysis section, is the centerpiece of this strategy, but we are also evaluating opportunities to add assembly capability in Vietnam and Thailand to serve specific customer programs.
+
+---
+
+MANUFACTURING AND SUPPLY CHAIN
+
+Our global manufacturing network consists of twelve facilities with a combined footprint of 4.2 million square feet. In fiscal 2026, these facilities produced approximately 3.8 million motor and controller units, 1.2 million sensor assemblies, and 890,000 control system modules. Our manufacturing strategy emphasizes flexibility, quality, and sustainability, with each facility configured to produce a defined portfolio of products using standardized processes and equipment platforms.
+
+The past year brought meaningful progress in our operational excellence journey. Our overall equipment effectiveness (OEE) improved by 3.2 percentage points to 78.4 percent, driven by reductions in unplanned downtime and changeover times. We achieved this through a combination of predictive maintenance analytics, standardized work instructions, and operator empowerment programs. Our quality performance also improved, with customer-reported defects per million opportunities declining to 142 from 198 in the prior year. This improvement was particularly pronounced in our Power Solutions segment, where we implemented a new statistical process control methodology for critical motor winding parameters.
+
+Supply chain management remains a critical capability and a persistent source of risk. Our bill of materials includes approximately 14,000 unique components sourced from 680 suppliers in thirty countries. In fiscal 2026, we completed a comprehensive supplier risk assessment that evaluated each supplier across dimensions including financial health, geographic concentration, regulatory compliance, and environmental performance. Based on this assessment, we identified forty-seven suppliers representing $87 million in annual spend as elevated-risk, and we have developed mitigation plans for each. These plans include dual-sourcing, strategic inventory buffers, and, in select cases, vertical integration through acquisition or joint venture.
+
+The most significant supply chain challenge we faced during the year was a temporary shortage of certain ferrite magnet grades used in our rare-earth-free motor designs. A fire at a key supplier's facility in Taiwan disrupted production for six weeks, forcing us to allocate available inventory across customer programs and to accelerate qualification of an alternative supplier in India. The crisis was managed without any customer line stoppages, but it underscored the vulnerability inherent in concentrated supply bases. We have since increased our safety stock of ferrite magnets from four weeks to twelve weeks and have qualified a second source for all critical magnetic materials.
+
+Logistics and distribution have also been areas of active improvement. We consolidated our European distribution network from four warehouses to two, achieving annual savings of $4.2 million while improving average delivery times by 18 hours. In North America, we implemented a transportation management system that optimizes routing and carrier selection based on real-time cost and capacity data. Freight costs as a percentage of revenue declined by 30 basis points, a meaningful improvement in an environment where transportation rates have been volatile.
+
+---
+
+RISK FACTORS
+
+Our business is subject to a variety of risks and uncertainties that could materially affect our financial condition, results of operations, and cash flows. The following discussion addresses the risks that we consider most significant, though it is not an exhaustive list. Investors should carefully consider these risks in conjunction with the other information contained in this report.
+
+Macroeconomic and Market Risks
+
+Our revenue and profitability are sensitive to conditions in the industrial capital equipment markets we serve. A sustained economic downturn, whether global or regional, could cause our customers to defer or cancel capital expenditure plans, reducing demand for our products. The semiconductor capital equipment market, in particular, has historically been highly cyclical, with periods of rapid expansion followed by sharp contractions. While we have diversified our revenue base to reduce dependence on this market, it still represents a meaningful portion of Motion Systems segment revenue.
+
+Currency exchange rate fluctuations affect our reported results because approximately 55 percent of our revenue is denominated in currencies other than the U.S. dollar. A sustained strengthening of the dollar against the euro, yen, or other major currencies would reduce our reported revenue and operating income, even if local-currency performance remains stable. We use forward contracts and options to hedge a portion of our transactional currency exposure, but these instruments do not eliminate risk entirely and can create accounting volatility.
+
+Competitive Risks
+
+We operate in markets characterized by intense competition on the basis of price, quality, delivery, and technical performance. Chinese and other Asian manufacturers have improved their capabilities and are competing aggressively in standard-efficiency product categories, putting pressure on pricing and margins. If we are unable to maintain our technology differentiation and application engineering capabilities, we could lose market share in premium segments as well.
+
+The pace of technological change in our industry creates both opportunities and risks. New materials, semiconductor technologies, or control algorithms could render our current product designs obsolete or could allow competitors to leapfrog our performance advantages. We invest substantially in R&D to stay ahead of these trends, but there is no guarantee that our investments will yield commercially successful products.
+
+Operational Risks
+
+Our manufacturing operations are subject to risks including equipment failures, natural disasters, labor disputes, and public health emergencies. A significant disruption at one of our major facilities, particularly Stuttgart or Michigan, could impair our ability to meet customer demand and could result in substantial financial losses. We maintain business interruption insurance, but coverage may be insufficient to fully compensate for all losses, and claims can take extended periods to resolve.
+
+Supply chain disruptions remain a persistent concern. Concentration in certain supplier geographies, limited availability of specialized materials, and geopolitical tensions all create vulnerability. The ferrite magnet shortage we experienced in fiscal 2026 is illustrative of the type of disruption that can occur with limited warning and can require rapid, costly mitigation actions.
+
+Regulatory and Legal Risks
+
+Our products and operations are subject to extensive regulation in the jurisdictions where we operate. Environmental regulations, product safety standards, trade policies, and data privacy laws all impose compliance burdens and can restrict our ability to sell certain products in certain markets. Changes in these regulations, or differences in interpretation by regulatory authorities, could require us to modify products, processes, or business practices in ways that increase cost or reduce revenue.
+
+We are party to various legal proceedings arising in the normal course of business, including product liability claims, intellectual property disputes, and employment-related matters. While we believe we have adequate reserves for known contingencies, the outcome of litigation is inherently uncertain, and an adverse ruling in a significant case could have a material financial impact.
+
+---
+
+SUSTAINABILITY AND CORPORATE RESPONSIBILITY
+
+Aurora Dynamics is committed to operating in a manner that creates value for all stakeholders — shareholders, employees, customers, suppliers, and the communities in which we operate — while minimizing our environmental footprint. Our sustainability strategy is organized around four pillars: decarbonization, circular economy, responsible supply chains, and social impact.
+
+In fiscal 2026, we reduced our Scope 1 and 2 greenhouse gas emissions by 14 percent relative to the prior year, bringing our cumulative reduction to 31 percent since our 2020 baseline. The improvements were driven by energy efficiency projects, renewable energy procurement, and the transition of our vehicle fleet to electric power. We have committed to achieving net-zero Scope 1 and 2 emissions by 2040 and are developing a roadmap for addressing Scope 3 emissions, which represent the majority of our carbon footprint.
+
+Our circular economy initiatives focus on designing products for longevity, repairability, and recyclability. We have established remanufacturing centers in Michigan and Germany that refurbish used motors and controllers to like-new condition, extending product lifecycles and reducing raw material consumption. In fiscal 2026, we remanufactured 42,000 units, diverting approximately 1,800 metric tons of material from landfills. We are also working with customers to implement take-back programs for end-of-life products, with the goal of achieving a 90 percent collection rate by 2030.
+
+Responsible supply chain management is a priority, particularly for materials with significant environmental or social impacts. We have implemented a responsible minerals policy that requires suppliers to provide chain-of-custody documentation for tin, tantalum, tungsten, and gold, and we are extending this approach to cobalt and lithium. We participate in the Responsible Minerals Initiative and conduct third-party audits of high-risk suppliers.
+
+Our social impact programs focus on education, workforce development, and community investment. In fiscal 2026, we invested $12 million in these programs, including scholarships for students pursuing degrees in engineering and manufacturing, apprenticeships that combine on-the-job training with classroom instruction, and grants to community organizations in the regions where we operate. We believe that these investments strengthen our talent pipeline and deepen our social license to operate.
+
+---
+
+CORPORATE GOVERNANCE
+
+Aurora Dynamics is committed to maintaining the highest standards of corporate governance. Our board of directors consists of eleven members, ten of whom are independent under applicable stock exchange rules. The board has established four standing committees — Audit, Compensation, Nominating and Governance, and Technology and Innovation — each composed entirely of independent directors.
+
+During fiscal 2026, the board held eight regular meetings and three special meetings, with average attendance of 97 percent. The board conducted its annual self-evaluation process, which included individual director assessments and a comprehensive review of board composition, committee structure, and governance practices. Based on this evaluation, the board approved several enhancements to its oversight processes, including more frequent briefings on cybersecurity risk and the establishment of a dedicated subcommittee to oversee AI ethics and governance.
+
+Our executive compensation program is designed to align management incentives with long-term shareholder value creation. The program consists of base salary, annual cash incentives tied to financial and operational performance metrics, and long-term equity awards that vest based on three-year relative total shareholder return and return on invested capital. For fiscal 2026, 72 percent of the Chief Executive Officer's target compensation was delivered in the form of variable or equity-based pay, reinforcing the link between pay and performance.
+
+We maintain a robust ethics and compliance program, including a global code of conduct, regular training for all employees, and a confidential hotline for reporting concerns. In fiscal 2026, we conducted 14,200 hours of compliance training and investigated 127 matters reported through the hotline or other channels. None of these matters resulted in findings of material violations, but several led to process improvements and additional training in specific areas.
+
+---
+
+FACILITIES AND CAPITAL EXPENDITURE
+
+Our capital expenditure program for fiscal 2026 totaled $122 million, compared to $108 million in the prior year. The increase reflected accelerated investment in capacity expansion, digital infrastructure, and new product introduction tooling. We expect capital expenditures to increase to approximately $160 million in fiscal 2027 as we execute the next phase of our strategic capacity plan.
+
+The largest single project in our fiscal 2026 capex program was the $34 million expansion of the Michigan Power Solutions facility, which added 180,000 square feet of manufacturing space and increased annual motor assembly capacity by 18 percent. The project was completed in January 2026 and has already achieved its target throughput and yield metrics. We are now planning a second phase that would add solid-state controller assembly and testing capability, with an estimated investment of $28 million and a target completion date in the second half of fiscal 2028.
+
+In Europe, we invested $19 million in the Stuttgart digital transformation and $14 million in the Eindhoven technology center build-out. The Stuttgart MES deployment is now live across all production lines and has delivered measurable improvements in throughput, quality, and inventory accuracy. The Eindhoven facility is fully operational and has already begun producing prototype quantities of our gallium-nitride inverter modules for customer qualification.
+
+Our Asia-Pacific capacity investments are progressing on schedule, with one important revision. The new Jakarta factory will commence operations in Q3 2027, adding 12,000 units per month to our Southeast Asian production footprint, representing a critical milestone in our regional diversification strategy. However, Jakarta facility update: due to permitting delays, the site is now scheduled for Q2 2028, with initial capacity of 8,000 units per month, though phased ramp-up plans remain under review pending final regulatory clearance. The permitting delays relate to environmental impact assessments and local zoning approvals that have taken longer than originally anticipated. We are working closely with Indonesian authorities and our local construction partners to resolve these issues and minimize further schedule impact. Despite the delay, we remain committed to the Jakarta project and believe it will deliver attractive returns once operational.
+
+We also invested $8 million in our Querétaro facility to upgrade assembly equipment and improve ergonomic conditions for operators, and $6 million in IT infrastructure, including the migration of our enterprise resource planning system to a cloud-based architecture. The ERP migration was completed in April 2026 with minimal disruption to operations and has already improved data accessibility and reporting speed for our finance and supply chain teams.
+
+---
+
+FORWARD-LOOKING STATEMENTS
+
+This annual report contains forward-looking statements within the meaning of applicable securities laws. These statements are based on current expectations, estimates, forecasts, and projections about the industries in which we operate and the beliefs and assumptions of our management. Forward-looking statements are generally identified by words such as "will," "expects," "anticipates," "plans," "believes," "seeks," "estimates," and similar expressions. These statements are not guarantees of future performance and involve risks, uncertainties, and assumptions that are difficult to predict. Actual results may differ materially from those expressed or implied by these forward-looking statements. We undertake no obligation to update any forward-looking statement to reflect events or circumstances occurring after the date of this report.
+
+---
+
+CONSOLIDATED STATEMENTS OF OPERATIONS
+(In millions, except per share amounts)
+
+For the years ended March 31:
+Revenue: 2026 — $4,872; 2025 — $4,540; 2024 — $4,198
+Cost of goods sold: 2026 — $3,263; 2025 — $3,096; 2024 — $2,891
+Gross profit: 2026 — $1,609; 2025 — $1,444; 2024 — $1,307
+Selling, general, and administrative: 2026 — $712; 2025 — $691; 2024 — $642
+Research and development: 2026 — $438; 2025 — $398; 2024 — $361
+Operating income: 2026 — $459; 2025 — $382; 2024 — $304
+Interest expense: 2026 — $58; 2025 — $62; 2024 — $71
+Income before taxes: 2026 — $401; 2025 — $320; 2024 — $233
+Income tax provision: 2026 — $89; 2025 — $62; 2024 — $42
+Net income: 2026 — $312; 2025 — $258; 2024 — $191
+
+---
+
+CONSOLIDATED BALANCE SHEETS
+(In millions)
+
+At March 31:
+Cash and equivalents: 2026 — $1,084; 2025 — $912
+Accounts receivable: 2026 — $687; 2025 — $634
+Inventories: 2026 — $542; 2025 — $498
+Property, plant, and equipment: 2026 — $1,234; 2025 — $1,156
+Goodwill and intangibles: 2026 — $1,890; 2025 — $1,912
+Total assets: 2026 — $6,823; 2025 — $6,412
+Total debt: 2026 — $1,450; 2025 — $1,520
+Total liabilities: 2026 — $3,456; 2025 — $3,398
+Shareholders' equity: 2026 — $3,367; 2025 — $3,014
+
+---
+
+CONSOLIDATED STATEMENTS OF CASH FLOWS
+(In millions)
+
+For the year ended March 31, 2026:
+Cash provided by operating activities: $734
+Cash used in investing activities: ($156)
+Cash used in financing activities: ($406)
+Net increase in cash: $172
+
+---
+
+NOTES TO CONSOLIDATED FINANCIAL STATEMENTS
+
+Note 1 — Basis of Presentation
+The accompanying consolidated financial statements have been prepared in accordance with accounting principles generally accepted in the United States of America and include the accounts of Aurora Dynamics Corporation and its wholly owned subsidiaries. All intercompany transactions and balances have been eliminated in consolidation. The fiscal year ends on March 31.
+
+Note 2 — Revenue Recognition
+Revenue is recognized when control of promised goods or services is transferred to customers in an amount that reflects the consideration to which the company expects to be entitled. For product sales, control generally transfers at the point of shipment or delivery, depending on the terms of the contract. For software subscriptions and maintenance services, revenue is recognized ratably over the subscription period.
+
+Note 3 — Inventories
+Inventories are stated at the lower of cost or net realizable value. Cost is determined by the first-in, first-out method for raw materials and the weighted-average method for work-in-process and finished goods. The company records inventory reserves for excess, obsolete, and slow-moving inventory based on historical usage patterns and forecasted demand.
+
+Note 4 — Property, Plant, and Equipment
+Property, plant, and equipment are recorded at cost less accumulated depreciation. Depreciation is computed using the straight-line method over the estimated useful lives of the assets, which range from three years for tooling and equipment to forty years for buildings and improvements. Leasehold improvements are amortized over the shorter of the lease term or the estimated useful life.
+
+Note 5 — Goodwill and Intangible Assets
+Goodwill represents the excess of purchase price over the fair value of identifiable net assets acquired in business combinations. Goodwill is not amortized but is tested for impairment annually or more frequently if events or circumstances indicate that the carrying value may not be recoverable. Intangible assets with finite lives, primarily technology and customer relationships, are amortized over their estimated useful lives, which range from five to fifteen years.
+
+Note 6 — Debt
+The company's debt consists of senior unsecured notes, a revolving credit facility, and various term loans and capital leases. The senior unsecured notes bear interest at fixed rates and mature between 2029 and 2034. The revolving credit facility, which provides up to $750 million of borrowing capacity, bears interest at variable rates based on SOFR plus a margin. At March 31, 2026, there were no outstanding borrowings under the revolving credit facility.
+
+Note 7 — Income Taxes
+The company accounts for income taxes using the asset and liability method. Deferred tax assets and liabilities are recognized for the future tax consequences of temporary differences between the financial statement carrying amounts and the tax bases of assets and liabilities. The company maintains valuation allowances against deferred tax assets when it is more likely than not that such assets will not be realized.
+
+Note 8 — Employee Benefit Plans
+The company sponsors defined contribution retirement plans for substantially all employees and defined benefit pension plans for certain employees in Europe. Contributions to defined contribution plans are expensed as incurred. The defined benefit pension plans are accounted for using actuarial methods, and the funded status of the plans is recognized on the balance sheet.
+
+Note 9 — Commitments and Contingencies
+The company has entered into various non-cancelable operating leases for facilities and equipment, with future minimum lease payments totaling $234 million. The company is also party to various legal proceedings and claims arising in the normal course of business. While the outcome of these matters cannot be predicted with certainty, management believes that the ultimate resolution will not have a material adverse effect on the company's financial position.
+
+Note 10 — Segment Information
+The company operates through three reportable segments: Motion Systems, Power Solutions, and Industrial Controls. Segment operating income excludes certain corporate expenses, acquisition-related amortization, and other items that are not allocated to the segments. The company evaluates segment performance based on revenue and operating income.
+
+Note 11 — Subsequent Events
+In April 2026, the company announced a strategic partnership with a leading European battery cell manufacturer to co-develop next-generation battery management systems for commercial vehicle applications. The partnership involves a joint investment of €45 million over three years and includes exclusive supply arrangements for certain product categories. The company is currently evaluating the accounting treatment of this arrangement and will provide additional disclosure in its first quarter fiscal 2027 filing.
+
+In May 2026, the company completed the sale of its non-core industrial lighting product line for $23 million in cash. The transaction resulted in a pre-tax gain of $8 million, which will be recognized in the first quarter of fiscal 2027. The lighting product line generated revenue of $34 million and operating income of $2 million in fiscal 2026.
+
+---
+
+MANAGEMENT'S DISCUSSION AND ANALYSIS
+
+The following discussion should be read in conjunction with the consolidated financial statements and notes thereto included elsewhere in this report. This discussion contains forward-looking statements that involve risks and uncertainties. Actual results could differ materially from those anticipated in these forward-looking statements.
+
+Overview
+
+Fiscal 2026 was a year of solid financial performance and strategic progress. Revenue growth of 7.3 percent reflected healthy demand across most of our end markets, while margin expansion demonstrated the operating leverage inherent in our business model. We completed the integration of Meridian Components, expanded our manufacturing capacity in Michigan, and made meaningful progress on our sustainability commitments. At the same time, we faced headwinds including supply chain disruptions, currency translation effects, and competitive pricing pressure in certain product categories.
+
+Results of Operations
+
+Revenue increased by $332 million, or 7.3 percent, from $4,540 million in fiscal 2025 to $4,872 million in fiscal 2026. The increase was driven by volume growth of approximately 5 percent, favorable product mix of approximately 1.5 percent, and pricing actions of approximately 0.8 percent. Foreign currency translation reduced reported revenue growth by 1.8 percentage points.
+
+Gross profit increased by $165 million, or 11.4 percent, while the gross margin expanded by 120 basis points to 33.0 percent. The margin improvement was attributable to favorable mix shifts toward higher-margin Power Solutions products, productivity gains in our European manufacturing network, and the absence of the supply chain premium freight and expediting costs that had depressed margins in fiscal 2025. These improvements were partially offset by higher raw material costs, particularly for copper and rare-earth materials.
+
+Selling, general, and administrative expenses increased by $21 million, or 3.0 percent, reflecting higher variable compensation, digital marketing investments, and the full-year effect of Meridian Components. As a percentage of revenue, SG&A declined by 60 basis points to 14.6 percent, demonstrating operating leverage.
+
+Research and development expenses increased by $40 million, or 10.1 percent, as we accelerated investment in our solid-state controller platform, next-generation motor topologies, and AI-enabled predictive maintenance software. R&D intensity increased by 20 basis points to 9.0 percent of revenue.
+
+Operating income increased by $77 million, or 20.2 percent, while the operating margin expanded by 100 basis points to 9.4 percent. Adjusted operating income, which excludes acquisition-related amortization, restructuring charges, and certain legal settlements, increased by $91 million, or 15.1 percent, with the adjusted operating margin expanding by 110 basis points to 14.2 percent.
+
+Interest expense declined by $4 million, or 6.5 percent, due to lower average debt balances and the refinancing of higher-coupon debt in February 2026. The effective tax rate was 22.2 percent, compared to 19.4 percent in the prior year. The increase reflected changes in the geographic mix of earnings and the resolution of certain tax matters that had favorably impacted the prior year.
+
+Net income increased by $54 million, or 20.9 percent, to $312 million. Diluted earnings per share increased by 21.5 percent to $4.18, reflecting the net income growth and a 1.2 percent reduction in weighted average diluted shares outstanding due to share repurchases.
+
+Liquidity and Capital Resources
+
+Cash flow from operations was $734 million, an increase of $83 million from the prior year. The improvement was driven by higher net income, favorable working capital dynamics, and reduced inventory buildup. Days sales outstanding improved by 2 days to 51 days, while inventory turns improved by 0.3 turns to 5.8 times. Capital expenditures were $122 million, and free cash flow was $612 million.
+
+At March 31, 2026, we had cash and cash equivalents of $1,084 million and total debt of $1,450 million. Our net debt-to-EBITDA ratio was 0.4x, providing substantial financial flexibility. We believe that our cash flow from operations, combined with available borrowing capacity under our revolving credit facility, will be sufficient to fund our operations, capital expenditures, dividend payments, and share repurchases for at least the next twelve months.
+
+---
+
+CERTIFICATIONS
+
+I, Margaret Chen, certify that:
+
+1. I have reviewed this annual report on Form 10-K of Aurora Dynamics Corporation;
+2. Based on my knowledge, this report does not contain any untrue statement of a material fact or omit to state a material fact necessary to make the statements made, in light of the circumstances under which such statements were made, not misleading with respect to the period covered by this report;
+3. Based on my knowledge, the financial statements, and other financial information included in this report, fairly present in all material respects the financial condition, results of operations and cash flows of the registrant as of, and for, the periods presented in this report;
+4. The registrant's other certifying officer and I are responsible for establishing and maintaining disclosure controls and procedures and internal control over financial reporting for the registrant and have designed such disclosure controls and procedures to ensure that material information relating to the registrant is made known to us by others within those entities;
+5. The registrant's other certifying officer and I have disclosed, based on our most recent evaluation of internal control over financial reporting, to the registrant's auditors and the audit committee of the board of directors all significant deficiencies and material weaknesses in the design or operation of internal control over financial reporting which are reasonably likely to adversely affect the registrant's ability to record, process, summarize and report financial information.
+
+Date: June 15, 2026
+
+/s/ Margaret Chen
+Margaret Chen
+Chief Executive Officer
+
+---
+
+I, Robert Yamamoto, certify that:
+
+1. I have reviewed this annual report on Form 10-K of Aurora Dynamics Corporation;
+2. Based on my knowledge, this report does not contain any untrue statement of a material fact or omit to state a material fact necessary to make the statements made, in light of the circumstances under which such statements were made, not misleading with respect to the period covered by this report;
+3. Based on my knowledge, the financial statements, and other financial information included in this report, fairly present in all material respects the financial condition, results of operations and cash flows of the registrant as of, and for, the periods presented in this report;
+4. The registrant's other certifying officer and I are responsible for establishing and maintaining disclosure controls and procedures and internal control over financial reporting for the registrant.
+
+Date: June 15, 2026
+
+/s/ Robert Yamamoto
+Robert Yamamoto
+Chief Financial Officer
+
+---
+
+REPORT OF INDEPENDENT REGISTERED PUBLIC ACCOUNTING FIRM
+
+To the Shareholders and Board of Directors of Aurora Dynamics Corporation:
+
+We have audited the accompanying consolidated balance sheets of Aurora Dynamics Corporation and subsidiaries as of March 31, 2026 and 2025, and the related consolidated statements of operations, comprehensive income, shareholders' equity, and cash flows for each of the three years in the period ended March 31, 2026. These financial statements are the responsibility of the company's management. Our responsibility is to express an opinion on these financial statements based on our audits.
+
+We conducted our audits in accordance with the standards of the Public Company Accounting Oversight Board (United States). Those standards require that we plan and perform the audit to obtain reasonable assurance about whether the financial statements are free of material misstatement. An audit includes examining, on a test basis, evidence supporting the amounts and disclosures in the financial statements. An audit also includes assessing the accounting principles used and significant estimates made by management, as well as evaluating the overall financial statement presentation. We believe that our audits provide a reasonable basis for our opinion.
+
+In our opinion, the financial statements referred to above present fairly, in all material respects, the financial position of Aurora Dynamics Corporation and subsidiaries as of March 31, 2026 and 2025, and the results of their operations and their cash flows for each of the three years in the period ended March 31, 2026, in conformity with accounting principles generally accepted in the United States of America.
+
+We also have audited, in accordance with the standards of the Public Company Accounting Oversight Board (United States), the effectiveness of Aurora Dynamics Corporation's internal control over financial reporting as of March 31, 2026, based on criteria established in Internal Control — Integrated Framework issued by the Committee of Sponsoring Organizations of the Treadway Commission, and our report dated June 15, 2026, expressed an unqualified opinion on the effectiveness of the company's internal control over financial reporting.
+
+/s/ Harrison & Vale LLP
+Cleveland, Ohio
+June 15, 2026
+
+---
+
+EXHIBIT INDEX
+
+Exhibit 3.1 — Restated Certificate of Incorporation
+Exhibit 3.2 — Amended and Restated Bylaws
+Exhibit 4.1 — Form of Senior Indenture
+Exhibit 10.1 — Amended and Restated Credit Agreement
+Exhibit 10.2 — Form of Executive Employment Agreement
+Exhibit 10.3 — Meridian Components Acquisition Agreement
+Exhibit 21.1 — Subsidiaries of the Registrant
+Exhibit 23.1 — Consent of Harrison & Vale LLP
+Exhibit 31.1 — CEO Certification pursuant to Section 302 of the Sarbanes-Oxley Act
+Exhibit 31.2 — CFO Certification pursuant to Section 302 of the Sarbanes-Oxley Act
+Exhibit 32.1 — CEO Certification pursuant to Section 906 of the Sarbanes-Oxley Act
+Exhibit 32.2 — CFO Certification pursuant to Section 906 of the Sarbanes-Oxley Act
+
+---
+
+SIGNATURES
+
+Pursuant to the requirements of Section 13 or 15(d) of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned, thereunto duly authorized.
+
+AURORA DYNAMICS CORPORATION
+
+Date: June 15, 2026
+
+/s/ Margaret Chen
+Margaret Chen
+Chief Executive Officer
+
+Pursuant to the requirements of the Securities Exchange Act of 1934, this report has been signed below by the following persons on behalf of the registrant and in the capacities and on the dates indicated.
+
+/s/ Margaret Chen
+Margaret Chen, Chief Executive Officer and Director
+
+/s/ Robert Yamamoto
+Robert Yamamoto, Chief Financial Officer
+
+/s/ Patricia Okafor
+Patricia Okafor, Chairman of the Board
+
+/s/ James Whitfield
+James Whitfield, Director
+
+/s/ Elena Vasquez
+Elena Vasquez, Director
+
+/s/ Hiroshi Tanaka
+Hiroshi Tanaka, Director
+
+/s/ Sophie Dumont
+Sophie Dumont, Director
+
+/s/ Kwame Asante
+Kwame Asante, Director
+
+/s/ Linda Park
+Linda Park, Director
+
+/s/ David O'Connell
+David O'Connell, Director
+
+/s/ Amara Singh
+Amara Singh, Director
+
+
+
+---
+
+ADDENDUM A: DETAILED OPERATIONAL REVIEW BY PRODUCT LINE
+
+Motion Systems — Servo Motor Portfolio
+
+Our servo motor portfolio spans four product families: the Aurora S-Series (standard industrial servo), the Aurora P-Series (precision positioning), the Aurora H-Series (high-torque direct drive), and the Aurora M-Series (miniature frameless). In fiscal 2026, the S-Series accounted for 38 percent of Motion Systems segment revenue, the P-Series for 29 percent, the H-Series for 21 percent, and the M-Series for 12 percent. This mix reflects the continued strength of industrial automation applications and the growing adoption of direct-drive architectures in semiconductor and flat-panel display manufacturing equipment.
+
+The S-Series platform was refreshed in the second quarter with the introduction of the S-4000 generation, which incorporates a new lamination design that reduces core losses by 15 percent while maintaining the same outer dimensions as the previous S-3000 generation. This backward-compatible form factor allows customers to upgrade performance without modifying their mechanical integration, a feature that has proven particularly valuable in retrofit applications. We shipped 94,000 S-4000 units during the fiscal year and have received qualification approvals from six of our top ten OEM customers. The transition from S-3000 to S-4000 is expected to be substantially complete by the end of calendar 2027.
+
+The P-Series precision servo line saw its strongest growth in the lithography and inspection equipment segments, where nanometer-level positioning accuracy is required. Our proprietary optical encoder integration, which eliminates the mechanical coupling between motor and feedback device, has become a de facto standard for certain classes of step-and-repeat systems. Revenue from lithography applications grew by 31 percent year-over-year, and we have secured design wins at two additional equipment manufacturers that are developing next-generation extreme ultraviolet systems. The P-Series product line now carries an average selling price of $4,200 per axis, approximately 3.5 times the S-Series average, and gross margins that are 1,200 basis points higher.
+
+The H-Series high-torque direct-drive motors address applications where mechanical gearboxes or belt drives introduce unacceptable backlash, noise, or maintenance requirements. These motors are particularly well-suited to large-format CNC machine tools, rotary indexing tables, and telescope drive systems. In fiscal 2026, we introduced the H-9000 frame size, which delivers 12,000 Nm of continuous torque in a package that is 22 percent lighter than the nearest competitive offering. The H-9000 has been adopted by a major European machine tool builder for its five-axis machining center platform, with an estimated program lifetime value of $28 million.
+
+The M-Series miniature frameless motors are designed for integration into customer housings and are used in surgical robots, exoskeletons, and advanced prosthetics. This product line requires specialized manufacturing processes, including vacuum impregnation and precision balancing, that we perform in a dedicated cleanroom facility in Ohio. Revenue from medical robotics applications grew by 18 percent, and we are exploring opportunities in the emerging humanoid robot market, where several well-funded startups have expressed interest in our torque-density capabilities.
+
+Motion Systems — Linear Actuator Portfolio
+
+Our linear actuator product line includes ball-screw actuators, roller-screw actuators, and direct-drive linear motors. The ball-screw line, which targets general industrial automation, grew revenue by 4 percent in fiscal 2026, reflecting stable demand but increasing price competition from Asian suppliers. The roller-screw line, which offers higher load capacity and longer life for demanding applications such as pressing and clamping, grew by 9 percent. The direct-drive linear motor line, which eliminates mechanical transmission elements entirely, grew by 22 percent and now represents 18 percent of segment revenue.
+
+The direct-drive linear motor growth was driven primarily by demand from semiconductor capital equipment manufacturers, who require the sub-micron positioning accuracy and vibration-free operation that only linear motor technology can provide. Our LDM-5000 series, which uses a proprietary ironless coil design to eliminate cogging forces, has been qualified by three of the four largest lithography equipment suppliers. The qualification process for semiconductor equipment is extraordinarily rigorous, typically requiring eighteen to twenty-four months of testing and documentation. Once qualified, however, these design wins tend to be sticky, as equipment manufacturers are reluctant to re-qualify alternative suppliers mid-program.
+
+We have also made progress in expanding the linear actuator portfolio into non-semiconductor markets. The LDM-2000 series, a lower-cost variant designed for packaging machinery and electronic assembly equipment, was launched in the third quarter and has already achieved a run rate of $3.4 million annually. We believe that the packaging machinery market represents a $180 million addressable opportunity for our linear actuator technology, and we have allocated additional engineering resources to develop application-specific variants for this segment.
+
+Power Solutions — Electric Forklift Powertrains
+
+The electric forklift market is undergoing a structural transition from lead-acid battery systems to lithium-ion systems, and within lithium-ion, from passive battery management to active, intelligent battery management. Our integrated powertrain offering addresses this transition by combining a high-efficiency motor, a matched motor controller, and an intelligent battery management system into a single, warrantied package. This integration eliminates the engineering risk and system-level optimization burden that forklift OEMs would otherwise face when sourcing these components from multiple suppliers.
+
+In fiscal 2026, we shipped 47,000 integrated powertrain units, representing a 16 percent increase over the prior year. Our market share in the Class 1 and Class 2 electric forklift segments (counterbalance and reach trucks) reached 23 percent, up from 19 percent three years earlier. The growth has been driven by our third-generation motor topology, which achieves a peak efficiency of 96.2 percent while eliminating rare-earth magnets through an innovative ferrite-assisted reluctance design. This design choice has proven prescient, as rare-earth magnet prices have increased by 34 percent over the past eighteen months due to supply constraints and export restrictions.
+
+We secured three new platform wins during the year, with combined lifetime revenue potential estimated at $340 million. The first win was with a European OEM for a new series of three-wheel counterbalance trucks targeting the Asian market. The second was with a North American OEM for a line of automated guided vehicles designed for e-commerce fulfillment centers. The third was with a Japanese OEM for a compact reach truck platform that incorporates our battery-swapping interface, allowing operators to exchange depleted battery packs in under three minutes.
+
+The battery management system component of our powertrain has become an increasingly important differentiator. Our BMS-3000 platform uses a distributed cell-monitoring architecture that provides state-of-charge estimation accuracy of plus or minus 1.5 percent, compared to industry averages of plus or minus 3 percent. This accuracy translates directly into operational efficiency, as forklift fleet operators can safely utilize a higher percentage of battery capacity without risking unexpected depletion. We have filed twelve patent applications related to our battery management algorithms and have licensed one of our cell-balancing patents to a leading battery cell manufacturer.
+
+Power Solutions — Agricultural Electrification
+
+Agricultural machinery electrification is an emerging market that sits at the intersection of regulatory pressure, total-cost-of-ownership economics, and precision farming requirements. In Europe, the Farm to Fork strategy under the European Green Deal targets a 50 percent reduction in pesticide use and a 20 percent reduction in fertilizer use by 2030, objectives that are difficult to achieve with conventional mechanical systems but become feasible with electrically actuated precision application equipment.
+
+Our agricultural electrification product line includes electric drivetrain kits for tractors, electrically actuated implement systems, and battery-swapping infrastructure for high-utilization operations. In fiscal 2026, revenue from agricultural applications grew by 19 percent to $187 million, with the strongest growth in France, Germany, and Poland. Our electric drivetrain kits, which allow OEMs to offer hybrid or fully electric variants of existing tractor platforms without redesigning the chassis, have been particularly successful. We shipped 3,400 kits during the year, up from 2,100 in the prior year.
+
+The battery-swapping service model, which we piloted with a cooperative of French wine growers in the Bordeaux region, has demonstrated compelling economics. The cooperative operates twelve tractors during the harvest season, each running approximately fourteen hours per day. With conventional plug-in charging, each tractor would require two to three hours of downtime per day. With our battery-swapping system, downtime is reduced to under four minutes per swap, effectively eliminating charging-related productivity losses. The cooperative has reported a 12 percent increase in effective harvesting capacity and a reduction in operator fatigue due to the elimination of noise and vibration during night shifts.
+
+We are now expanding the battery-swapping pilot to additional regions and crop types. In the Netherlands, we are working with a tulip bulb farming cooperative to adapt the system for their specific operating patterns. In California, we are in discussions with a large-scale almond grower to deploy a solar-powered battery-swapping station that would allow fully off-grid operation. These pilots are generating valuable operational data that is informing the design of our next-generation battery pack, which will feature higher energy density, faster swap compatibility, and improved cold-weather performance.
+
+Industrial Controls — Edge Computing and Analytics
+
+The Industrial Controls segment's transition from hardware-centric to software-centric business models accelerated in fiscal 2026. Our Aurora Insight platform, which aggregates sensor data from production equipment to detect anomalies and recommend maintenance actions, has emerged as the flagship offering in this transformation. The platform consists of three components: edge computing modules that perform local data processing and feature extraction, a cloud-based analytics engine that applies machine learning models to identify patterns and predict failures, and a web-based dashboard that presents actionable recommendations to maintenance teams.
+
+At the end of fiscal 2026, 340 manufacturing facilities worldwide were enrolled in the Aurora Insight platform, up from 210 at the beginning of the year. The average facility deploys 47 connected assets, yielding a total enrolled base of 15,980 assets. The platform generated subscription revenue of $52 million in fiscal 2026, up from $34 million in the prior year, and we expect this revenue stream to grow at a compound annual rate of approximately 30 percent through fiscal 2029.
+
+The machine learning models underlying Aurora Insight have been trained on a corpus of more than 4.2 billion sensor readings, encompassing vibration, temperature, current, and voltage data from motors and controllers operating in diverse industrial environments. This training data allows the models to distinguish between normal operational variation and early indicators of bearing degradation, winding insulation breakdown, or controller fault conditions. In validation studies conducted with customers, the platform has demonstrated a mean time to failure prediction of 340 hours, with a false positive rate of 8 percent. These performance metrics compare favorably to rule-based condition monitoring systems, which typically provide 80 to 120 hours of warning and false positive rates of 20 to 30 percent.
+
+We are now developing Aurora Insight 3.0, which will incorporate generative AI capabilities to generate natural-language maintenance recommendations and automate the creation of standard operating procedures. The generative AI module will be trained on a corpus of maintenance manuals, troubleshooting guides, and historical repair records, allowing it to provide context-specific guidance that goes beyond simple fault classification. For example, rather than reporting "Bearing degradation detected on Motor M-47," the system will generate a recommendation such as "Schedule replacement of the drive-end bearing on Motor M-47 within the next 14 days. Order part number BRG-6205-2RS from inventory or supplier. Estimated replacement time: 2.5 hours. Refer to procedure MP-2047 for detailed instructions." We believe that this level of specificity will accelerate maintenance response times and reduce the cognitive load on maintenance technicians.
+
+---
+
+ADDENDUM B: SUPPLY CHAIN RESILIENCE INITIATIVES
+
+The global supply chain environment of fiscal 2026 presented both challenges and opportunities for Aurora Dynamics. While the acute disruptions of the pandemic years have largely subsided, a new set of complexities has emerged, including geopolitical trade restrictions, climate-related shipping disruptions, and the concentration of critical material processing in a small number of jurisdictions. Our response has been to build a supply chain that is not merely efficient but resilient — capable of absorbing shocks and recovering quickly when disruptions occur.
+
+Supplier Diversification Program
+
+In fiscal 2025, we launched a formal supplier diversification program with the objective of reducing single-source dependencies and geographic concentration in our supply base. The program has three pillars: dual-sourcing for critical components, regional sourcing for freight-sensitive materials, and strategic inventory buffers for items with long lead times or limited alternative sources.
+
+During fiscal 2026, we completed the dual-sourcing qualification for 127 component families that had previously been single-sourced. This process involved qualifying alternative suppliers, conducting production trials, and updating our engineering drawings and quality specifications to accommodate the minor dimensional and material variations that inevitably exist between suppliers. The dual-sourcing program increased our qualified supplier base by 18 percent and reduced our single-source exposure from 23 percent of procurement spend to 14 percent.
+
+Regional sourcing has been particularly important for our European and Asian operations, where transoceanic freight costs and transit times create competitive disadvantages for suppliers located in distant regions. We have worked with our North American suppliers to establish European distribution hubs and have qualified local suppliers for commodity items such as fasteners, seals, and standard electrical components. In Asia, we have expanded our supplier development program in Vietnam and Thailand, providing technical assistance and quality training to local manufacturers who previously lacked the capability to meet our specifications.
+
+Strategic inventory buffers have been established for components with lead times exceeding twenty weeks or for which alternative sources cannot be qualified within six months. These buffers are sized based on a statistical model that considers demand variability, lead time variability, and the cost of stockout. At the end of fiscal 2026, strategic buffer inventory represented $87 million of our total inventory balance, compared to $34 million at the beginning of fiscal 2025. While this inventory carries a carrying cost, we believe that the reduction in stockout risk and the improvement in customer delivery performance justify the investment.
+
+Material Risk Management
+
+Our products depend on a variety of materials that are subject to price volatility and supply risk. Copper, steel, aluminum, and rare-earth elements represent the largest material cost categories, together accounting for approximately 28 percent of cost of goods sold. In fiscal 2026, we implemented a comprehensive material risk management program that includes forward purchasing, index-based pricing contracts, and material substitution research.
+
+For copper, which represents our single largest material exposure, we entered into forward purchase agreements covering approximately 60 percent of our expected requirements for fiscal 2027. These agreements lock in prices at levels that are approximately 8 percent below the current spot price, providing cost certainty and a modest hedge against price increases. For the remaining 40 percent of our copper requirements, we have negotiated index-based pricing with our key suppliers, which allows us to pass through a portion of price movements to customers through our contractual pricing mechanisms.
+
+Rare-earth elements, particularly neodymium and dysprosium, are used in the permanent magnets for our high-performance servo motors. The supply of these elements is concentrated in China, which accounts for approximately 60 percent of global mining output and 90 percent of refining capacity. In fiscal 2026, we reduced our rare-earth magnet content by 15 percent through the adoption of our ferrite-assisted reluctance motor designs, and we established a strategic partnership with a Canadian rare-earth mining project to secure a non-Chinese source of raw materials. The Canadian project is expected to begin production in 2028, and we have committed to purchase 400 metric tons annually at prices indexed to the Shanghai Rare Earth Exchange.
+
+Logistics and Distribution Optimization
+
+Our logistics network has undergone significant restructuring over the past two years. In Europe, we consolidated our distribution network from four warehouses to two, achieving annual savings of $4.2 million while improving average delivery times by 18 hours. The consolidation was enabled by improvements in demand forecasting accuracy, which allowed us to reduce safety stock levels without compromising service levels, and by the implementation of a warehouse management system that optimized picking routes and storage locations.
+
+In North America, we implemented a transportation management system that optimizes carrier selection and routing based on real-time cost and capacity data. The system considers factors including freight rates, transit times, carrier reliability scores, and carbon emissions when selecting the optimal shipping mode and carrier for each order. During fiscal 2026, the system processed 48,000 shipments and achieved an average cost reduction of 4.3 percent compared to the previous manual carrier selection process. We also reduced our empty miles by 12 percent through improved backhaul coordination with our carriers.
+
+The Asia-Pacific logistics network has been expanded to support our regional growth ambitions. We established a regional distribution center in Singapore in March 2026, which serves as a consolidation point for shipments from our European and North American manufacturing facilities and as a fulfillment center for local customers. The Singapore facility has reduced average delivery times for ASEAN customers from eighteen days to six days and has allowed us to offer value-added services such as kitting, labeling, and light assembly.
+
+---
+
+ADDENDUM C: RESEARCH AND DEVELOPMENT PIPELINE
+
+Our research and development activities are organized around three capability platforms: adaptive motion control, predictive maintenance analytics, and sustainable powertrain integration. Each platform is supported by a dedicated engineering team, a defined technology roadmap, and a portfolio of active projects at various stages of maturity. In fiscal 2026, we invested $438 million in R&D, representing 9.0 percent of revenue, and filed 187 new patent applications.
+
+Adaptive Motion Control Platform
+
+The adaptive motion control platform focuses on developing motor and controller technologies that can optimize their own performance in real time based on load conditions, environmental factors, and wear state. The platform's flagship project is the development of a self-commissioning servo system that can automatically identify the mechanical parameters of the driven load — including inertia, damping, and stiffness — and optimize its control gains without human intervention. This capability would eliminate the need for specialized tuning engineers and would allow servo systems to maintain optimal performance as mechanical systems age or change.
+
+The self-commissioning project has completed its proof-of-concept phase and is now in the engineering validation phase. We have demonstrated the technology on six distinct load types, including ball-screw drives, belt drives, and direct-drive rotary tables, and have achieved tuning accuracy that is within 5 percent of the performance achieved by experienced human technicians. The project is on track for product launch in the second half of fiscal 2028.
+
+A second project under the adaptive motion control platform is the development of a sensorless control algorithm for permanent-magnet motors that can estimate rotor position without the need for physical encoders or resolvers. Sensorless control reduces system cost, improves reliability by eliminating a potential failure mode, and allows motors to operate in environments where encoder contamination would be problematic. Our sensorless algorithm uses a high-frequency injection technique that is robust to parameter variation and can maintain stable operation at speeds as low as 0.5 rpm. We have filed four patent applications covering this technology and are working with two beta customers to validate performance in production environments.
+
+Predictive Maintenance Analytics Platform
+
+The predictive maintenance analytics platform builds on the sensor data infrastructure and machine learning capabilities that underpin our Aurora Insight product. The platform's near-term focus is on expanding the range of failure modes that can be predicted and on improving the accuracy and lead time of predictions. Current research priorities include the detection of early-stage winding insulation degradation, the prediction of gearbox bearing failures in high-load applications, and the identification of controller fault conditions that precede catastrophic failures.
+
+The winding insulation degradation project uses a combination of partial discharge monitoring and dielectric spectroscopy to detect the microscopic voids and moisture ingress that precede insulation breakdown. These techniques have been used for decades in high-voltage power transformers but have not previously been applied to low-voltage industrial motors due to cost and complexity constraints. We have developed a compact, cost-effective sensor module that can be integrated into our motor designs without significant cost penalty and have demonstrated detection of insulation defects six to twelve months before they would cause failure.
+
+The gearbox bearing failure prediction project addresses a significant pain point for our customers in material handling and mining applications, where gearbox failures can result in days of unplanned downtime and repair costs exceeding $50,000. We have developed a physics-informed machine learning model that combines vibration frequency analysis with lubricant degradation metrics to predict bearing failures with a mean warning time of 420 hours. The model is currently being validated with a major mining equipment manufacturer and has demonstrated a false positive rate of 6 percent in field trials.
+
+Sustainable Powertrain Integration Platform
+
+The sustainable powertrain integration platform focuses on developing electric drivetrain technologies that reduce energy consumption, minimize material usage, and eliminate dependence on environmentally problematic materials. The platform's most advanced project is the solid-state motor controller, which uses silicon carbide and gallium nitride power semiconductors to achieve switching frequencies above 100 kHz, compared to 10 to 20 kHz for conventional silicon IGBT controllers. The higher switching frequency allows for smaller filter components, faster current control loops, and reduced motor losses due to improved current waveform quality.
+
+Our gallium nitride inverter module, developed at the Eindhoven technology center, has achieved a power density of 45 kW per liter, approximately three times that of our current silicon-based designs. The module has passed thermal cycling, vibration, and electromagnetic compatibility testing and is now in the pre-production qualification phase with two forklift OEMs and one agricultural machinery OEM. We expect to begin volume production in the first half of fiscal 2028.
+
+A longer-term project under the sustainable powertrain platform is the development of a fully recyclable motor design that uses no permanent magnets and no rare-earth materials. This motor uses a synchronous reluctance topology with ferrite-assisted torque production, combined with a biodegradable winding insulation system and aluminum rotor construction. While the performance of this design does not yet match our permanent-magnet motors for high-torque-density applications, it is competitive for many standard industrial applications and offers a compelling sustainability profile. We have built and tested six prototype units and are working with a European appliance manufacturer to evaluate the design for a washing machine application.
+
+---
+
+ADDENDUM D: HUMAN CAPITAL AND WORKFORCE DEVELOPMENT
+
+At the close of fiscal 2026, Aurora Dynamics employed 18,400 people across twenty-three countries. Our workforce is diverse in terms of geography, function, and background, and we believe that this diversity is a source of competitive advantage. Our talent strategy focuses on attracting, developing, and retaining the technical and leadership capabilities that our business requires, while fostering a culture of inclusion, safety, and continuous improvement.
+
+Talent Acquisition
+
+We recruited 2,340 new employees in fiscal 2026, with the highest hiring volumes in engineering, manufacturing operations, and sales. Engineering hires included 340 mechanical engineers, 180 electrical engineers, 120 software engineers, and 85 data scientists. We have expanded our campus recruiting program to include twenty-seven universities in North America, Europe, and Asia, and we have established internship programs that provide a pipeline of early-career talent. Our intern-to-full-time conversion rate was 68 percent in fiscal 2026, and interns who convert typically reach full productivity three months faster than external hires in comparable roles.
+
+For experienced hires, we have invested in employer branding and digital recruiting capabilities. Our careers website was redesigned in the second quarter to provide a more immersive and informative candidate experience, including virtual facility tours, employee testimonial videos, and detailed job previews that accurately represent the day-to-day realities of each role. We have also implemented an applicant tracking system that uses natural language processing to screen resumes and reduce unconscious bias in the initial selection process.
+
+Workforce Development
+
+We invested $24 million in formal training and development programs in fiscal 2026, equivalent to $1,304 per employee. These programs include technical skills training, leadership development, and safety certification. Our technical training curriculum covers topics such as motor design principles, control theory, materials science, and manufacturing processes, and is delivered through a combination of classroom instruction, e-learning modules, and hands-on laboratory exercises.
+
+The leadership development program targets high-potential employees at the supervisor, manager, and director levels. The program includes a 360-degree feedback assessment, individualized coaching, and a capstone project that requires participants to lead a cross-functional improvement initiative. In fiscal 2026, 340 employees completed the leadership development program, and 78 percent of program graduates were promoted or assumed expanded responsibilities within eighteen months of completion.
+
+Safety performance is a critical measure of operational excellence. Our total recordable incident rate in fiscal 2026 was 1.2 per 100 full-time equivalent employees, compared to an industry average of 3.4. We achieved this performance through a combination of engineering controls, administrative procedures, and behavioral safety programs. Our safety culture is reinforced by daily pre-shift safety briefings, near-miss reporting systems, and monthly safety recognition awards. Four of our facilities — Michigan, Stuttgart, Querétaro, and Eindhoven — achieved zero recordable incidents for the full fiscal year.
+
+Compensation and Benefits
+
+Our compensation philosophy is to provide market-competitive base pay, performance-based variable compensation, and comprehensive benefits that support employee well-being. In fiscal 2026, we conducted a comprehensive market pricing study covering all job families and geographies, and we adjusted base pay for 94 percent of employees to maintain competitive positioning. Our target total compensation is positioned at the 60th percentile of our peer group for equivalent roles.
+
+Variable compensation includes annual cash incentives tied to company, business unit, and individual performance metrics, as well as long-term equity awards for employees at the manager level and above. The annual incentive plan paid out at 112 percent of target for fiscal 2026, reflecting strong financial and operational performance. Equity awards vest over three years and are subject to clawback provisions in the event of financial restatements or misconduct.
+
+Our benefits portfolio includes health insurance, retirement savings plans, paid time off, parental leave, and wellness programs. In fiscal 2026, we enhanced our mental health benefits by adding eight free counseling sessions per year for all employees and their dependents, and by training 120 mental health first aiders across our facilities. We also introduced a sabbatical program that allows employees with ten or more years of service to take a four-week paid leave for personal development, travel, or family care.
+
+---
+
+ADDENDUM E: ENVIRONMENTAL, SOCIAL, AND GOVERNANCE METRICS
+
+Aurora Dynamics is committed to transparent reporting of our environmental, social, and governance performance. The following metrics have been prepared in accordance with the Global Reporting Initiative Standards and have been reviewed by our internal audit function.
+
+Environmental Metrics
+
+Scope 1 and 2 greenhouse gas emissions: 142,000 metric tons CO2 equivalent, down 14 percent from fiscal 2025 and 31 percent from fiscal 2020 baseline.
+Energy consumption: 384,000 MWh, down 8 percent from fiscal 2025.
+Renewable energy share: 34 percent of total electricity consumption, up from 26 percent in fiscal 2025.
+Water consumption: 1.2 million cubic meters, down 3 percent from fiscal 2025.
+Waste to landfill: 4,200 metric tons, down 22 percent from fiscal 2025.
+Recycled content in products: 18 percent by weight, up from 14 percent in fiscal 2025.
+
+Social Metrics
+
+Total employees: 18,400, up 4 percent from fiscal 2025.
+Gender representation: 34 percent women overall, 28 percent in technical roles, 22 percent in senior leadership.
+Voluntary turnover: 8.1 percent, down from 9.4 percent in fiscal 2025.
+Employee engagement score: 74 percent favorable, up from 69 percent in fiscal 2025.
+Training hours per employee: 28 hours, up from 24 hours in fiscal 2025.
+Total recordable incident rate: 1.2 per 100 FTE, down from 1.5 in fiscal 2025.
+
+Governance Metrics
+
+Board independence: 91 percent independent directors.
+Board gender diversity: 45 percent women.
+Board racial/ethnic diversity: 36 percent underrepresented minorities.
+CEO pay ratio: 142:1 (CEO total compensation to median employee total compensation).
+Anti-corruption training completion: 100 percent of employees in high-risk roles.
+Supplier code of conduct coverage: 94 percent of procurement spend.
+
+---
+
+ADDENDUM F: SHAREHOLDER RETURN ANALYSIS
+
+Over the past five years, Aurora Dynamics has delivered a total shareholder return of 87 percent, compared to 62 percent for the S&P 500 and 71 percent for the Dow Jones U.S. Industrial Machinery Index. This outperformance has been driven by consistent revenue growth, margin expansion, and disciplined capital allocation.
+
+Our dividend has increased at a compound annual rate of 8.4 percent over the past five years, and our payout ratio has remained stable at approximately 47 percent of net income. We believe that this payout level strikes an appropriate balance between returning cash to shareholders and retaining earnings for reinvestment in growth opportunities.
+
+Share repurchases have been an important component of our capital allocation strategy. Over the past five years, we have repurchased $612 million of our common stock, reducing shares outstanding by 8.3 percent. Repurchases have been executed opportunistically, with higher activity during periods of valuation dislocation and lower activity when strategic investment opportunities have been compelling.
+
+Our return on invested capital was 14.8 percent in fiscal 2026, compared to 12.9 percent in fiscal 2025 and 11.2 percent in fiscal 2024. This improvement reflects the operating leverage inherent in our business model and the returns generated by our strategic investments. We target a ROIC of 15 percent over the business cycle and believe that our current trajectory is consistent with achieving this target.
+
+---
+
+This concludes the Annual Report of Aurora Dynamics Corporation for the fiscal year ended March 31, 2026.
+
+
+
+
+---
+
+ADDENDUM G: COMPETITIVE LANDSCAPE AND MARKET POSITIONING
+
+The industrial automation and electromechanical systems markets in which Aurora Dynamics operates are characterized by intense competition, rapid technological change, and significant barriers to entry for new participants. Our competitive position varies by product category, geographic region, and customer segment, and our strategy is tailored to the specific dynamics of each market niche.
+
+Motion Systems Competitive Environment
+
+The global servo motor market is estimated at $12.4 billion in calendar 2025 and is projected to grow at a compound annual rate of 6.8 percent through 2030. The market is fragmented, with the top five suppliers — Siemens, Yaskawa, Panasonic, Mitsubishi, and Aurora Dynamics — collectively holding approximately 48 percent market share. Aurora Dynamics ranks fifth globally with an estimated 6.2 percent share, but we hold significantly higher shares in specific niches such as precision semiconductor equipment (18 percent) and medical robotics (14 percent).
+
+Siemens and Yaskawa are our most significant competitors in the general industrial servo market. Both companies benefit from broad product portfolios, extensive distribution networks, and deep relationships with major OEMs that have been built over decades. Siemens, in particular, has leveraged its position in programmable logic controllers and industrial software to create an ecosystem effect that encourages customers to standardize on Siemens motion control products. Yaskawa's strength lies in its manufacturing scale and cost competitiveness in standard-efficiency product categories.
+
+Our competitive response to these established players has focused on three vectors: technical differentiation in high-performance applications, application engineering depth that large competitors struggle to replicate at scale, and a service model that emphasizes speed and flexibility over breadth. In head-to-head competitive situations, we win approximately 34 percent of opportunities when we are the incumbent supplier and 22 percent when we are challenging an incumbent. Our win rate is highest in applications requiring customization, short lead times, or specialized technical support — precisely the situations where our organizational structure and culture provide advantages.
+
+Chinese competitors, including Estun, Inovance, and Leadshine, have emerged as credible threats in standard-efficiency servo and stepper motor categories. These companies have improved their quality and reliability to the point where they are now acceptable for many general automation applications, and they compete aggressively on price, typically offering 25 to 40 percent discounts relative to European and Japanese suppliers. We have chosen not to compete directly with these suppliers on price; instead, we have ceded the lowest-margin segments of the standard-efficiency market and focused our efforts on premium applications where our technology differentiation is most pronounced.
+
+Power Solutions Competitive Environment
+
+The electric powertrain market for off-highway vehicles is less mature and more fragmented than the industrial servo market. We estimate the total addressable market for electric forklift powertrains at $2.1 billion in calendar 2025, growing to $4.3 billion by 2030. The competitive landscape includes established motor manufacturers (such as ourselves, Dana, and Bosch Rexroth), battery system specialists (such as Flux Power and OneCharge), and integrated powertrain newcomers (such as Turntide Technologies and Dana's Spicer Electrified division).
+
+Our integrated powertrain offering, which combines motor, controller, and battery management in a single warrantied package, is differentiated from the component-level offerings of most competitors. This integration eliminates the engineering risk and system-level optimization burden that forklift OEMs would otherwise face when sourcing from multiple suppliers. We believe that the trend toward system-level procurement will accelerate as OEMs seek to reduce their internal engineering headcount and accelerate product development cycles.
+
+Dana is our most significant competitor in the integrated powertrain space. Dana's Spicer Electrified division has made aggressive investments in electric drivetrain technology and has secured several high-profile OEM partnerships. However, Dana's offering is currently focused on larger vehicle classes (Class 4 and above), while our strength is in Class 1, 2, and 3 vehicles. This segmentation has allowed both companies to grow without direct confrontation, though we expect competitive overlap to increase as Dana moves down-market and we move up-market.
+
+Turntide Technologies represents a disruptive competitive threat. The company has developed a switched reluctance motor technology that eliminates permanent magnets entirely and claims superior efficiency across a broader operating range than conventional permanent-magnet designs. Turntide has secured significant venture capital funding and has partnered with several major equipment manufacturers. While their technology is promising, we believe that our ferrite-assisted reluctance designs offer comparable magnet-free performance with lower acoustic noise and torque ripple, which are critical considerations for operator comfort in material handling applications.
+
+Industrial Controls Competitive Environment
+
+The programmable logic controller and industrial software markets are dominated by large automation companies with broad portfolios and established customer relationships. Siemens, Rockwell Automation, Schneider Electric, and Mitsubishi Electric collectively hold approximately 72 percent of the global PLC market. Aurora Dynamics is a niche player in this market, with a focus on mid-sized manufacturing facilities that value simplicity, affordability, and responsive technical support over the comprehensive feature sets offered by larger competitors.
+
+Our competitive strategy in Industrial Controls is to avoid head-to-head competition with the major players in large-scale, complex automation projects. Instead, we target applications where our motion control expertise creates natural adjacencies — such as machine tools, packaging machinery, and material handling systems — and where customers appreciate the tight integration between our controllers and our motors. This strategy has allowed us to build a profitable business with loyal customers, even though our absolute market share remains modest.
+
+The emergence of cloud-native industrial software platforms from companies such as PTC (ThingWorx), Siemens (MindSphere), and Rockwell (FactoryTalk) has created both opportunities and threats for our Industrial Controls segment. These platforms offer powerful analytics and visualization capabilities but require significant IT infrastructure and expertise that many of our target customers lack. Our Aurora Insight platform is positioned as a middle ground — offering advanced analytics without the complexity and cost of full-scale digital transformation. We believe that this positioning is well-suited to the mid-market manufacturing segment that represents our core customer base.
+
+---
+
+ADDENDUM H: SUBSEQUENT EVENTS AND OUTLOOK
+
+Since the close of the fiscal year on March 31, 2026, several events have occurred that are relevant to an understanding of our current position and prospects.
+
+In April 2026, we announced a strategic partnership with VoltaCell GmbH, a leading European manufacturer of lithium-ion battery cells for commercial vehicle applications. The partnership involves a joint investment of €45 million over three years to co-develop next-generation battery management systems optimized for VoltaCell's high-energy-density cylindrical cell format. The collaboration includes exclusive supply arrangements under which Aurora Dynamics will be the preferred battery management system supplier for VoltaCell's commercial vehicle battery packs, and VoltaCell will be the preferred cell supplier for Aurora Dynamics' powertrain integration programs. We believe that this partnership will accelerate our development timeline for fourth-generation battery management systems and will provide us with early access to emerging cell chemistries.
+
+In May 2026, we completed the sale of our industrial lighting product line to Lumenara Industries for $23 million in cash. The lighting product line, which generated revenue of $34 million and operating income of $2 million in fiscal 2026, was a non-core legacy business that we had acquired as part of a broader transaction in 2014. The divestiture allows us to focus our resources and management attention on our core motion, power, and control businesses. The transaction resulted in a pre-tax gain of $8 million, which will be recognized in the first quarter of fiscal 2027.
+
+In June 2026, we received notification from the U.S. Department of Commerce that our application for an export license to supply precision servo motors for a semiconductor manufacturing project in China had been approved. The license, which covers shipments valued at approximately $18 million over eighteen months, resolves a regulatory uncertainty that had delayed the program since January. We have resumed shipments and are working with the customer to recover the schedule delay through expedited production and air freight.
+
+Looking ahead to fiscal 2027, we expect revenue growth in the range of 6 to 9 percent, with adjusted operating margin expansion of 50 to 100 basis points. The growth outlook assumes continued strength in Power Solutions, modest growth in Motion Systems, and a gradual recovery in Industrial Controls as capital expenditure cycles in the automotive and consumer electronics sectors normalize. We expect capital expenditures of approximately $160 million, reflecting the next phase of our capacity expansion program, continued investment in the Eindhoven technology center, and tooling for new product launches.
+
+Our guidance is subject to significant uncertainties, including the pace of global economic recovery, the evolution of trade policies, commodity price movements, and competitive dynamics. We will provide updates to our guidance as the year progresses and as visibility into these factors improves.
+
+---
+
+CERTIFICATION REGARDING DISCLOSURE CONTROLS AND PROCEDURES
+
+We have evaluated, with the participation of our Chief Executive Officer and Chief Financial Officer, the effectiveness of our disclosure controls and procedures as of March 31, 2026. Based on this evaluation, our Chief Executive Officer and Chief Financial Officer have concluded that our disclosure controls and procedures are effective to ensure that information required to be disclosed by us in reports that we file or submit under the Securities Exchange Act of 1934 is recorded, processed, summarized, and reported within the time periods specified in the Securities and Exchange Commission's rules and forms, and that such information is accumulated and communicated to our management, including our Chief Executive Officer and Chief Financial Officer, as appropriate to allow timely decisions regarding required disclosure.
+
+We have also evaluated, with the participation of our Chief Executive Officer and Chief Financial Officer, our internal control over financial reporting as of March 31, 2026. Based on this evaluation, our Chief Executive Officer and Chief Financial Officer have concluded that our internal control over financial reporting is effective. The effectiveness of our internal control over financial reporting as of March 31, 2026, has been audited by Harrison & Vale LLP, an independent registered public accounting firm, as stated in their report included elsewhere in this filing.
+
+There were no changes in our internal control over financial reporting during the quarter ended March 31, 2026, that have materially affected, or are reasonably likely to materially affect, our internal control over financial reporting.
+
+---
+
+PRINCIPAL ACCOUNTING FEES AND SERVICES
+
+The following table presents fees for professional services rendered by Harrison & Vale LLP for the fiscal years ended March 31, 2026 and 2025:
+
+Audit fees: 2026 — $3,420,000; 2025 — $3,180,000
+Audit-related fees: 2026 — $280,000; 2025 — $245,000
+Tax fees: 2026 — $890,000; 2025 — $765,000
+All other fees: 2026 — $45,000; 2025 — $38,000
+
+The audit committee has established policies and procedures for the pre-approval of audit and non-audit services provided by our independent registered public accounting firm. All services provided by Harrison & Vale LLP during fiscal 2026 were pre-approved by the audit committee in accordance with these policies.
+
+---
+
+SECURITY OWNERSHIP OF CERTAIN BENEFICIAL OWNERS AND MANAGEMENT
+
+The following table sets forth information regarding the beneficial ownership of our common stock as of May 31, 2026, by each person or group known to us to be the beneficial owner of more than 5 percent of our outstanding common stock, by each director, by each named executive officer, and by all directors and executive officers as a group.
+
+Vanguard Group, Inc.: 8,420,000 shares (11.2%)
+BlackRock, Inc.: 6,890,000 shares (9.2%)
+State Street Corporation: 4,560,000 shares (6.1%)
+Margaret Chen: 142,000 shares (0.19%)
+Robert Yamamoto: 98,000 shares (0.13%)
+All directors and executive officers as a group (15 persons): 684,000 shares (0.91%)
+
+---
+
+EXECUTIVE COMPENSATION DISCUSSION AND ANALYSIS
+
+This discussion and analysis describes the material elements of our executive compensation program for fiscal 2026 and explains the compensation decisions made by the compensation committee for our named executive officers.
+
+Compensation Philosophy and Objectives
+
+Our executive compensation program is designed to attract, retain, and motivate talented executives who can drive sustainable long-term value creation for our shareholders. The program is guided by three principles: pay for performance, alignment with shareholder interests, and market competitiveness. We believe that a significant portion of executive compensation should be variable and tied to measurable financial and operational outcomes, and that long-term incentives should encourage decisions that enhance long-term shareholder value rather than short-term earnings.
+
+Elements of Compensation
+
+Base salaries for our named executive officers are reviewed annually and are positioned at the 50th percentile of our peer group, which consists of eighteen publicly traded industrial machinery and electrical equipment companies with revenue between $2 billion and $10 billion. In fiscal 2026, base salaries for our named executive officers were increased by an average of 3.5 percent, reflecting market adjustments and individual performance.
+
+Annual cash incentives are awarded under our Executive Incentive Plan, which measures performance against targets for revenue growth, adjusted operating margin, and free cash flow conversion. For fiscal 2026, the target annual incentive opportunity ranged from 75 percent to 125 percent of base salary for our named executive officers, with actual payouts determined by formula based on performance against the pre-established targets. The plan paid out at 112 percent of target for fiscal 2026.
+
+Long-term equity incentives are granted in the form of performance share units (PSUs) and restricted stock units (RSUs). PSUs vest based on three-year relative total shareholder return compared to our peer group and three-year average return on invested capital. RSUs vest ratably over three years and are intended to promote retention. In fiscal 2026, the compensation committee granted PSUs with a target value of 200 percent of base salary for the Chief Executive Officer and 125 percent of base salary for the other named executive officers.
+
+Compensation Committee Discretion
+
+The compensation committee retains discretion to adjust formula-derived payouts upward or downward based on qualitative assessments of individual and company performance, provided that any upward adjustment is disclosed and explained. In fiscal 2026, the committee exercised negative discretion to reduce the Chief Executive Officer's annual incentive payout by $85,000 to reflect the Jakarta permitting delay and its impact on the company's Asia-Pacific expansion timeline. This reduction was disclosed in the proxy statement and was consistent with the committee's practice of holding executives accountable for operational setbacks even when overall financial performance is strong.
+
+---
+
+RELATED PARTY TRANSACTIONS
+
+During fiscal 2026, there were no transactions between Aurora Dynamics and any related party that exceeded $120,000 in aggregate value and that were required to be disclosed under applicable securities regulations. The company has a written policy requiring that any transaction between the company and a director, executive officer, or 5 percent shareholder, or any of their immediate family members, be reviewed and approved by the audit committee. The audit committee did not review or approve any such transactions during the fiscal year.
+
+---
+
+LEGAL PROCEEDINGS
+
+The company is party to various legal proceedings arising in the normal course of business, including product liability claims, intellectual property disputes, and employment-related matters. As of the date of this report, there are no pending legal proceedings that management believes will have a material adverse effect on the company's financial position, results of operations, or cash flows.
+
+In March 2026, the company settled a patent infringement lawsuit filed by a competitor in the U.S. District Court for the Northern District of Ohio. The lawsuit alleged that certain features of our Aurora Insight predictive maintenance platform infringed two patents held by the competitor. The settlement involved a one-time payment of $4.2 million and a cross-license agreement that grants each party limited rights to use certain of the other party's patents. The settlement amount was fully reserved in fiscal 2025 and did not impact fiscal 2026 results.
+
+---
+
+MARKET FOR REGISTRANT'S COMMON EQUITY
+
+Our common stock is listed on the New York Stock Exchange under the ticker symbol "ADC." As of May 31, 2026, there were approximately 74.8 million shares of common stock outstanding, held by 2,340 record holders. The high and low sales prices for our common stock during fiscal 2026 were $89.45 and $62.30, respectively. The closing price on March 31, 2026, was $78.20.
+
+---
+
+SELECTED FINANCIAL DATA
+
+The following table presents selected consolidated financial data for each of the five fiscal years ended March 31, 2026. This data should be read in conjunction with the consolidated financial statements and notes thereto included elsewhere in this report.
+
+(in millions, except per share and employee data)
+
+2026: Revenue $4,872; Net income $312; EPS (diluted) $4.18; Total assets $6,823; Employees 18,400
+2025: Revenue $4,540; Net income $258; EPS (diluted) $3.44; Total assets $6,412; Employees 17,700
+2024: Revenue $4,198; Net income $191; EPS (diluted) $2.54; Total assets $5,987; Employees 16,900
+2023: Revenue $3,890; Net income $167; EPS (diluted) $2.21; Total assets $5,654; Employees 16,200
+2022: Revenue $3,612; Net income $145; EPS (diluted) $1.91; Total assets $5,321; Employees 15,800
+
+---
+
+QUARTERLY FINANCIAL DATA (UNAUDITED)
+
+First Quarter: Revenue $1,124; Gross profit $368; Operating income $98; Net income $67; EPS $0.89
+Second Quarter: Revenue $1,198; Gross profit $398; Operating income $112; Net income $76; EPS $1.02
+Third Quarter: Revenue $1,245; Gross profit $412; Operating income $120; Net income $82; EPS $1.10
+Fourth Quarter: Revenue $1,305; Gross profit $431; Operating income $129; Net income $87; EPS $1.17
+
+---
+
+PERFORMANCE GRAPH
+
+The following graph compares the cumulative total shareholder return on Aurora Dynamics common stock with the cumulative total return of the S&P 500 Index and the Dow Jones U.S. Industrial Machinery Index for the five-year period ended March 31, 2026. The graph assumes an initial investment of $100 on March 31, 2021, and reinvestment of all dividends.
+
+Aurora Dynamics: 2021 — $100; 2022 — $108; 2023 — $124; 2024 — $145; 2025 — $162; 2026 — $187
+S&P 500: 2021 — $100; 2022 — $95; 2023 — $112; 2024 — $128; 2025 — $142; 2026 — $162
+DJ US Industrial Machinery: 2021 — $100; 2022 — $102; 2023 — $118; 2024 — $134; 2025 — $151; 2026 — $171
+
+---
+
+RECENT SALES OF UNREGISTERED SECURITIES
+
+During fiscal 2026, the company did not sell any equity securities that were not registered under the Securities Act of 1933.
+
+---
+
+DEFAULTS UPON SENIOR SECURITIES
+
+During fiscal 2026, the company was not in default on any of its debt obligations, and no senior securities were issued during the period.
+
+---
+
+MINE SAFETY DISCLOSURES
+
+Not applicable.
+
+---
+
+END OF ANNUAL REPORT

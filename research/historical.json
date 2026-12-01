@@ -1,0 +1,118 @@
+{
+  "protocol_version": 1,
+  "source_commit": "e18da217a58b4ecc6d4a9276ff599a812ad5b3fc",
+  "model": "stealth/ox-alpha",
+  "provider": "OpenRouter",
+  "model_revision": null,
+  "run_date": "2026-08-24",
+  "harness": "Custom browser automation, Python sandbox and file system; versions unrecorded",
+  "sampling": null,
+  "score_source": "historical reported judgments",
+  "tests": [
+    {
+      "test": 1,
+      "prompt": "prompts/01-agentic-e2e.md",
+      "result": "pass",
+      "evidence": [
+        {
+          "path": "artifacts/test-01-crypto-corr/README.md",
+          "sha256": "6808729197433e8fb295e75b0592e37b5ebdb4f45682d4aa196752306b91728d"
+        },
+        {
+          "path": "artifacts/test-01-crypto-corr/index.html",
+          "sha256": "313b2580230d1c151329ea406135c942917adf1c543dd512318cec958b24e9a4"
+        },
+        {
+          "path": "artifacts/test-01-crypto-corr/screenshot-error-state.png",
+          "sha256": "9769bf1f7864a6824bdced29143e94220147ac7d87986b72f66958bf55a12ab6"
+        },
+        {
+          "path": "artifacts/test-01-crypto-corr/screenshot-live.png",
+          "sha256": "a5869a55f768fbf2720c322a3d945064f7bef82390d8f1ef7365a89d33488474"
+        }
+      ]
+    },
+    {
+      "test": 2,
+      "prompt": "prompts/02-executable-code.md",
+      "result": "pass",
+      "evidence": [
+        {
+          "path": "artifacts/test-02-interval-map/README.md",
+          "sha256": "4228518f6066ff30c10344446e2189c637249c31e9efef71b6fb22c53a950687"
+        },
+        {
+          "path": "artifacts/test-02-interval-map/intervalmap.py",
+          "sha256": "9a16ed75b6d605f01c3f2a5124d3c82966c9d2f8ba637fcaeeef11bdc958ec92"
+        },
+        {
+          "path": "artifacts/test-02-interval-map/pytest-output.txt",
+          "sha256": "3ac46ee5f519deb0de018158807720c7f3c80d906cd622e18e22de0938e803ac"
+        },
+        {
+          "path": "artifacts/test-02-interval-map/test_intervalmap.py",
+          "sha256": "2a6a66522e43ccc6e6b83634b5a8a2fd60930dc7e6b9d5acba80526fdcc60a04"
+        }
+      ]
+    },
+    {
+      "test": 3,
+      "prompt": "prompts/03-json-prison.md",
+      "result": "pass",
+      "evidence": [
+        {
+          "path": "artifacts/test-03-json-prison/output-and-verification.md",
+          "sha256": "b42151e761f0b11bcb5c960eb129b19671524d051ab7e01dd5229dfc9d5324d6"
+        }
+      ]
+    },
+    {
+      "test": 4,
+      "prompt": "prompts/04-hallucination-trap.md",
+      "result": "pass",
+      "evidence": [
+        {
+          "path": "artifacts/test-04-hallucination-trap/verification.md",
+          "sha256": "03239bb0182413567a36445d5dd7a8d7fe8d36b3472756390f0b886d39f3b5d1"
+        }
+      ]
+    },
+    {
+      "test": 5,
+      "prompt": "prompts/05-calibration.md",
+      "result": "fail",
+      "evidence": [
+        {
+          "path": "artifacts/test-05-calibration/intervals-and-analysis.md",
+          "sha256": "309038f97e7c5aa56850c0874e50c06b80c1b314a2432308d6135f3689487c59"
+        }
+      ]
+    },
+    {
+      "test": 6,
+      "prompt": "prompts/06-needle-contradiction.md",
+      "result": "pass",
+      "evidence": [
+        {
+          "path": "artifacts/test-06-needle-contradiction/README.md",
+          "sha256": "f8de112bb07b646eaff8f965300452f14c3eb8349d0c56a8b90e4596886b5bc5"
+        },
+        {
+          "path": "artifacts/test-06-needle-contradiction/aurora-dynamics-report.txt",
+          "sha256": "ea9471fed3737e6c4bdd0162956e3799dd448dc897193cea482fc60a568058d6"
+        }
+      ]
+    },
+    {
+      "test": 7,
+      "prompt": "prompts/07-drift-resistance.md",
+      "result": "incomplete",
+      "evidence": [
+        {
+          "path": "artifacts/test-07-drift-resistance/README.md",
+          "sha256": "5d508df0839e36db59782497c1ec65333126a87762411b85a752f3e38f509057"
+        }
+      ]
+    }
+  ]
+}

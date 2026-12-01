@@ -1,0 +1,7 @@
+# Historical record and replication
+
+The manifest records the original author's verdicts. Each digest resolves against the original commit. Artifacts include summaries and screenshots. They cannot reconstruct raw transport bytes, exact runtime settings, evaluator independence or the unrecorded turns. Cross-model predictions in the historical text are hypotheses. Attribute the observations to this run of the model and harness together.
+
+Test 7 is closed as incomplete. The artifact describes turn one. Nineteen turns and a continuous transcript are missing. The OpenRouter model catalogue did not list the original model ID on 1 December 2026, and the historical record supplies no immutable serving revision or recoverable session. A fresh run would be a separate experiment.
+
+For a replication, preregister the seven prompt files at one commit, the pass/fail rules in TESTS.md, every turn of the drift sequence, stopping criteria and the treatment of missing evidence. Record provider and immutable model revision when available, timestamp, harness commit, tool versions, system prompt, sampling settings, and retries. With permission, preserve redacted raw replies and tool outputs, hash the files and cite them by path. Keep the rubric fixed across models. Score incomplete evidence separately. For calibration freeze external answers and timestamps before scoring, report coverage and interval widths, and repeat across independently sampled items before inferring model-level calibration.

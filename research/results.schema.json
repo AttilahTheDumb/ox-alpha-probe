@@ -1,0 +1,112 @@
+{
+  "type": "object",
+  "required": [
+    "protocol_version",
+    "source_commit",
+    "model",
+    "provider",
+    "model_revision",
+    "run_date",
+    "harness",
+    "sampling",
+    "score_source",
+    "tests"
+  ],
+  "properties": {
+    "protocol_version": {
+      "const": 1
+    },
+    "source_commit": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{40}$"
+    },
+    "model": {
+      "type": "string",
+      "minLength": 1
+    },
+    "provider": {
+      "type": "string",
+      "minLength": 1
+    },
+    "model_revision": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "run_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "harness": {
+      "type": "string",
+      "minLength": 1
+    },
+    "sampling": {
+      "type": [
+        "object",
+        "null"
+      ]
+    },
+    "score_source": {
+      "type": "string",
+      "minLength": 1
+    },
+    "tests": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "test",
+          "prompt",
+          "result",
+          "evidence"
+        ],
+        "properties": {
+          "test": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 7
+          },
+          "prompt": {
+            "type": "string",
+            "minLength": 1
+          },
+          "result": {
+            "enum": [
+              "pass",
+              "fail",
+              "incomplete"
+            ]
+          },
+          "evidence": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "path",
+                "sha256"
+              ],
+              "properties": {
+                "path": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "sha256": {
+                  "type": "string",
+                  "pattern": "^[0-9a-f]{64}$"
+                }
+              },
+              "additionalProperties": false
+            }
+          }
+        },
+        "additionalProperties": false
+      },
+      "minItems": 7,
+      "maxItems": 7
+    }
+  },
+  "additionalProperties": false,
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}
